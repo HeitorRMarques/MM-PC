@@ -74,6 +74,9 @@
     <EmbeddedResource Include="Cadastros\CadastroClientes.resx">
       <DependentUpon>CadastroClientes.cs</DependentUpon>
     </EmbeddedResource>
+    <EmbeddedResource Include="Cadastros\CadastroProdutos.resx">
+      <DependentUpon>CadastroProdutos.cs</DependentUpon>
+    </EmbeddedResource>
     <EmbeddedResource Include="Menu\Form1.resx">
       <DependentUpon>Menu.cs</DependentUpon>
     </EmbeddedResource>

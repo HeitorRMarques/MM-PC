@@ -28,33 +28,10 @@
         /// </summary>
         private void InitializeComponent()
         {
-            this.btn_Adicionar = new ReaLTaiizor.Controls.MaterialButton();
             this.btn_Excluir = new ReaLTaiizor.Controls.MaterialButton();
             this.btn_Cancelar = new ReaLTaiizor.Controls.MaterialButton();
+            this.btn_AdicionarCliente = new ReaLTaiizor.Controls.MaterialButton();
             this.SuspendLayout();
-            // 
-            // btn_Adicionar
-            // 
-            this.btn_Adicionar.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Bottom | System.Windows.Forms.AnchorStyles.Right)));
-            this.btn_Adicionar.AutoSize = false;
-            this.btn_Adicionar.AutoSizeMode = System.Windows.Forms.AutoSizeMode.GrowAndShrink;
-            this.btn_Adicionar.Density = ReaLTaiizor.Controls.MaterialButton.MaterialButtonDensity.Default;
-            this.btn_Adicionar.Depth = 0;
-            this.btn_Adicionar.HighEmphasis = true;
-            this.btn_Adicionar.Icon = null;
-            this.btn_Adicionar.IconType = ReaLTaiizor.Controls.MaterialButton.MaterialIconType.Rebase;
-            this.btn_Adicionar.Location = new System.Drawing.Point(437, 395);
-            this.btn_Adicionar.Margin = new System.Windows.Forms.Padding(12);
-            this.btn_Adicionar.MouseState = ReaLTaiizor.Helper.MaterialDrawHelper.MaterialMouseState.HOVER;
-            this.btn_Adicionar.Name = "btn_Adicionar";
-            this.btn_Adicionar.NoAccentTextColor = System.Drawing.Color.Empty;
-            this.btn_Adicionar.Size = new System.Drawing.Size(100, 40);
-            this.btn_Adicionar.TabIndex = 0;
-            this.btn_Adicionar.Text = "Adicionar";
-            this.btn_Adicionar.Type = ReaLTaiizor.Controls.MaterialButton.MaterialButtonType.Contained;
-            this.btn_Adicionar.UseAccentColor = false;
-            this.btn_Adicionar.UseVisualStyleBackColor = true;
-            this.btn_Adicionar.Click += new System.EventHandler(this.btn_Adicionar_Click);
             // 
             // btn_Excluir
             // 
@@ -102,6 +79,29 @@
             this.btn_Cancelar.UseVisualStyleBackColor = true;
             this.btn_Cancelar.Click += new System.EventHandler(this.btn_Cancelar_Click);
             // 
+            // btn_AdicionarCliente
+            // 
+            this.btn_AdicionarCliente.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Bottom | System.Windows.Forms.AnchorStyles.Right)));
+            this.btn_AdicionarCliente.AutoSize = false;
+            this.btn_AdicionarCliente.AutoSizeMode = System.Windows.Forms.AutoSizeMode.GrowAndShrink;
+            this.btn_AdicionarCliente.Density = ReaLTaiizor.Controls.MaterialButton.MaterialButtonDensity.Default;
+            this.btn_AdicionarCliente.Depth = 0;
+            this.btn_AdicionarCliente.HighEmphasis = true;
+            this.btn_AdicionarCliente.Icon = null;
+            this.btn_AdicionarCliente.IconType = ReaLTaiizor.Controls.MaterialButton.MaterialIconType.Rebase;
+            this.btn_AdicionarCliente.Location = new System.Drawing.Point(437, 395);
+            this.btn_AdicionarCliente.Margin = new System.Windows.Forms.Padding(12);
+            this.btn_AdicionarCliente.MouseState = ReaLTaiizor.Helper.MaterialDrawHelper.MaterialMouseState.HOVER;
+            this.btn_AdicionarCliente.Name = "btn_AdicionarCliente";
+            this.btn_AdicionarCliente.NoAccentTextColor = System.Drawing.Color.Empty;
+            this.btn_AdicionarCliente.Size = new System.Drawing.Size(100, 40);
+            this.btn_AdicionarCliente.TabIndex = 0;
+            this.btn_AdicionarCliente.Text = "Adicionar";
+            this.btn_AdicionarCliente.Type = ReaLTaiizor.Controls.MaterialButton.MaterialButtonType.Contained;
+            this.btn_AdicionarCliente.UseAccentColor = false;
+            this.btn_AdicionarCliente.UseVisualStyleBackColor = true;
+            this.btn_AdicionarCliente.Click += new System.EventHandler(this.btn_Adicionar_Click);
+            // 
             // Forms_CadastroClientes
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
@@ -109,7 +109,7 @@
             this.ClientSize = new System.Drawing.Size(800, 450);
             this.Controls.Add(this.btn_Cancelar);
             this.Controls.Add(this.btn_Excluir);
-            this.Controls.Add(this.btn_Adicionar);
+            this.Controls.Add(this.btn_AdicionarCliente);
             this.Name = "Forms_CadastroClientes";
             this.Text = "Cadastro Clientes";
             this.Load += new System.EventHandler(this.CadastroClientes_Load);
@@ -118,9 +118,8 @@
         }
 
         #endregion
-
-        private ReaLTaiizor.Controls.MaterialButton btn_Adicionar;
         private ReaLTaiizor.Controls.MaterialButton btn_Excluir;
         private ReaLTaiizor.Controls.MaterialButton btn_Cancelar;
+        private ReaLTaiizor.Controls.MaterialButton btn_AdicionarCliente;
     }
 }
