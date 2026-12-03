@@ -1,4 +1,6 @@
 <Solution>
-  <Project Path="MM-PCs/MM-PCs.csproj" />
+  <Project Path="MM-PCRepository/MM-PCRepository.csproj" Id="2d018bfe-bbe5-4376-bb5e-bd88cfc16441" />
+  <Project Path="MM-PCs/MM-PCDomain.csproj" />
+  <Project Path="MM-PCService/MM-PCService.csproj" Id="1b8148a6-3351-4f22-9f06-90c45388d4db" />
   <Project Path="TelaMenu/App.csproj" Id="af66e38e-6914-4d73-bd9e-b7daa6d93101" />
 </Solution>
