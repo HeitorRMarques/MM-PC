@@ -4,7 +4,8 @@ using System.Text;
 
 namespace MM_PCs.Base
 {
-    internal interface IBaseEntity
+    public interface IBaseEntity
     {
+        int Id {  get; set; }
     }
 }
