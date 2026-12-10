@@ -35,7 +35,7 @@
             this.TxtEstoque = new ReaLTaiizor.Controls.MaterialTextBoxEdit();
             this.TxtTelefone = new ReaLTaiizor.Controls.MaterialTextBoxEdit();
             this.TxtPreco = new ReaLTaiizor.Controls.MaterialTextBoxEdit();
-            this.materialComboBox1 = new ReaLTaiizor.Controls.MaterialComboBox();
+            this.TipoComboBox = new ReaLTaiizor.Controls.MaterialComboBox();
             this.Tipo = new System.Windows.Forms.DataGridViewTextBoxColumn();
             this.Descricao = new System.Windows.Forms.DataGridViewTextBoxColumn();
             this.Preco = new System.Windows.Forms.DataGridViewTextBoxColumn();
@@ -217,38 +217,29 @@
             this.TxtPreco.TrailingIcon = null;
             this.TxtPreco.UseSystemPasswordChar = false;
             // 
-            // materialComboBox1
+            // TipoComboBox
             // 
-            this.materialComboBox1.AutoResize = false;
-            this.materialComboBox1.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(255)))), ((int)(((byte)(255)))), ((int)(((byte)(255)))));
-            this.materialComboBox1.Depth = 0;
-            this.materialComboBox1.DrawMode = System.Windows.Forms.DrawMode.OwnerDrawVariable;
-            this.materialComboBox1.DropDownHeight = 174;
-            this.materialComboBox1.DropDownStyle = System.Windows.Forms.ComboBoxStyle.DropDownList;
-            this.materialComboBox1.DropDownWidth = 121;
-            this.materialComboBox1.Font = new System.Drawing.Font("Roboto Medium", 14F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Pixel);
-            this.materialComboBox1.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(222)))), ((int)(((byte)(0)))), ((int)(((byte)(0)))), ((int)(((byte)(0)))));
-            this.materialComboBox1.FormattingEnabled = true;
-            this.materialComboBox1.IntegralHeight = false;
-            this.materialComboBox1.ItemHeight = 43;
-            this.materialComboBox1.Items.AddRange(new object[] {
-            "CPU",
-            "MOBO",
-            "RAM",
-            "SSD",
-            "HDD",
-            "GPU",
-            "PSU",
-            "Gabinete",
-            "FANs"});
-            this.materialComboBox1.Location = new System.Drawing.Point(485, 71);
-            this.materialComboBox1.Margin = new System.Windows.Forms.Padding(12);
-            this.materialComboBox1.MaxDropDownItems = 4;
-            this.materialComboBox1.MouseState = ReaLTaiizor.Helper.MaterialDrawHelper.MaterialMouseState.OUT;
-            this.materialComboBox1.Name = "materialComboBox1";
-            this.materialComboBox1.Size = new System.Drawing.Size(121, 49);
-            this.materialComboBox1.StartIndex = 0;
-            this.materialComboBox1.TabIndex = 15;
+            this.TipoComboBox.AutoResize = false;
+            this.TipoComboBox.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(255)))), ((int)(((byte)(255)))), ((int)(((byte)(255)))));
+            this.TipoComboBox.Depth = 0;
+            this.TipoComboBox.DrawMode = System.Windows.Forms.DrawMode.OwnerDrawVariable;
+            this.TipoComboBox.DropDownHeight = 174;
+            this.TipoComboBox.DropDownStyle = System.Windows.Forms.ComboBoxStyle.DropDownList;
+            this.TipoComboBox.DropDownWidth = 121;
+            this.TipoComboBox.Font = new System.Drawing.Font("Roboto Medium", 14F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Pixel);
+            this.TipoComboBox.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(222)))), ((int)(((byte)(0)))), ((int)(((byte)(0)))), ((int)(((byte)(0)))));
+            this.TipoComboBox.FormattingEnabled = true;
+            this.TipoComboBox.IntegralHeight = false;
+            this.TipoComboBox.ItemHeight = 43;
+            this.TipoComboBox.Location = new System.Drawing.Point(485, 71);
+            this.TipoComboBox.Margin = new System.Windows.Forms.Padding(12);
+            this.TipoComboBox.MaxDropDownItems = 4;
+            this.TipoComboBox.MouseState = ReaLTaiizor.Helper.MaterialDrawHelper.MaterialMouseState.OUT;
+            this.TipoComboBox.Name = "TipoComboBox";
+            this.TipoComboBox.Size = new System.Drawing.Size(121, 49);
+            this.TipoComboBox.StartIndex = 0;
+            this.TipoComboBox.TabIndex = 15;
+            this.TipoComboBox.Tag = "Tipo";
             // 
             // Tipo
             // 
@@ -275,7 +266,7 @@
             this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
             this.ClientSize = new System.Drawing.Size(750, 450);
-            this.Controls.Add(this.materialComboBox1);
+            this.Controls.Add(this.TipoComboBox);
             this.Controls.Add(this.TxtEstoque);
             this.Controls.Add(this.TxtTelefone);
             this.Controls.Add(this.TxtPreco);
@@ -299,7 +290,7 @@
         private ReaLTaiizor.Controls.MaterialTextBoxEdit TxtEstoque;
         private ReaLTaiizor.Controls.MaterialTextBoxEdit TxtTelefone;
         private ReaLTaiizor.Controls.MaterialTextBoxEdit TxtPreco;
-        private ReaLTaiizor.Controls.MaterialComboBox materialComboBox1;
+        private ReaLTaiizor.Controls.MaterialComboBox TipoComboBox;
         private System.Windows.Forms.DataGridViewTextBoxColumn Tipo;
         private System.Windows.Forms.DataGridViewTextBoxColumn Descricao;
         private System.Windows.Forms.DataGridViewTextBoxColumn Preco;
