@@ -32,14 +32,14 @@
             this.btn_ExcluirProduto = new ReaLTaiizor.Controls.MaterialButton();
             this.btn_CancelarProduto = new ReaLTaiizor.Controls.MaterialButton();
             this.ProdutosdataGridView = new System.Windows.Forms.DataGridView();
-            this.TxtEstoque = new ReaLTaiizor.Controls.MaterialTextBoxEdit();
-            this.TxtTelefone = new ReaLTaiizor.Controls.MaterialTextBoxEdit();
-            this.TxtPreco = new ReaLTaiizor.Controls.MaterialTextBoxEdit();
-            this.TipoComboBox = new ReaLTaiizor.Controls.MaterialComboBox();
             this.Tipo = new System.Windows.Forms.DataGridViewTextBoxColumn();
             this.Descricao = new System.Windows.Forms.DataGridViewTextBoxColumn();
             this.Preco = new System.Windows.Forms.DataGridViewTextBoxColumn();
             this.Estoque = new System.Windows.Forms.DataGridViewTextBoxColumn();
+            this.TxtEstoque = new ReaLTaiizor.Controls.MaterialTextBoxEdit();
+            this.TxtTelefone = new ReaLTaiizor.Controls.MaterialTextBoxEdit();
+            this.TxtPreco = new ReaLTaiizor.Controls.MaterialTextBoxEdit();
+            this.TipoComboBox = new ReaLTaiizor.Controls.MaterialComboBox();
             ((System.ComponentModel.ISupportInitialize)(this.ProdutosdataGridView)).BeginInit();
             this.SuspendLayout();
             // 
@@ -120,6 +120,26 @@
             this.ProdutosdataGridView.Name = "ProdutosdataGridView";
             this.ProdutosdataGridView.Size = new System.Drawing.Size(446, 300);
             this.ProdutosdataGridView.TabIndex = 3;
+            // 
+            // Tipo
+            // 
+            this.Tipo.HeaderText = "Tipo";
+            this.Tipo.Name = "Tipo";
+            // 
+            // Descricao
+            // 
+            this.Descricao.HeaderText = "Descrição";
+            this.Descricao.Name = "Descricao";
+            // 
+            // Preco
+            // 
+            this.Preco.HeaderText = "R$";
+            this.Preco.Name = "Preco";
+            // 
+            // Estoque
+            // 
+            this.Estoque.HeaderText = "Estoque";
+            this.Estoque.Name = "Estoque";
             // 
             // TxtEstoque
             // 
@@ -226,9 +246,10 @@
             this.TipoComboBox.DropDownHeight = 174;
             this.TipoComboBox.DropDownStyle = System.Windows.Forms.ComboBoxStyle.DropDownList;
             this.TipoComboBox.DropDownWidth = 121;
-            this.TipoComboBox.Font = new System.Drawing.Font("Roboto Medium", 14F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Pixel);
+            this.TipoComboBox.Font = new System.Drawing.Font("Microsoft Sans Serif", 14F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Pixel);
             this.TipoComboBox.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(222)))), ((int)(((byte)(0)))), ((int)(((byte)(0)))), ((int)(((byte)(0)))));
             this.TipoComboBox.FormattingEnabled = true;
+            this.TipoComboBox.Hint = "Tipo";
             this.TipoComboBox.IntegralHeight = false;
             this.TipoComboBox.ItemHeight = 43;
             this.TipoComboBox.Location = new System.Drawing.Point(485, 71);
@@ -240,26 +261,6 @@
             this.TipoComboBox.StartIndex = 0;
             this.TipoComboBox.TabIndex = 15;
             this.TipoComboBox.Tag = "Tipo";
-            // 
-            // Tipo
-            // 
-            this.Tipo.HeaderText = "Tipo";
-            this.Tipo.Name = "Tipo";
-            // 
-            // Descricao
-            // 
-            this.Descricao.HeaderText = "Descrição";
-            this.Descricao.Name = "Descricao";
-            // 
-            // Preco
-            // 
-            this.Preco.HeaderText = "R$";
-            this.Preco.Name = "Preco";
-            // 
-            // Estoque
-            // 
-            this.Estoque.HeaderText = "Estoque";
-            this.Estoque.Name = "Estoque";
             // 
             // Forms_CadastroProdutos
             // 
