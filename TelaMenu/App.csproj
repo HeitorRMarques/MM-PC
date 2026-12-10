@@ -54,9 +54,6 @@
     <Compile Include="Base\CadastroBase.cs">
       <SubType>Form</SubType>
     </Compile>
-    <Compile Include="Cadastros\CadastroCliente.cs">
-      <SubType>Form</SubType>
-    </Compile>
     <Compile Include="Cadastros\CadastroClientes.cs">
       <SubType>Form</SubType>
     </Compile>

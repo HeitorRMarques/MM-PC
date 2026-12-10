@@ -1,4 +1,5 @@
 ﻿using AssistenciaRepository.Base;
+using FluentValidation;
 using MM_PCs.Base;
 using System.ComponentModel.DataAnnotations;
 
@@ -48,7 +49,7 @@ namespace AssistenciaService.Base
             if (!result.IsValid)
             {
                 var mensagens = string.Join(Environment.NewLine, result.Errors.Select(e => e.ErrorMessage));
-                throw new ValidationException(mensagens);
+                throw new FluentValidation.ValidationException(mensagens);
             }
         }
     }

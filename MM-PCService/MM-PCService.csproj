@@ -9,8 +9,14 @@
   </PropertyGroup>
 
   <ItemGroup>
+    <PackageReference Include="FluentValidation" Version="12.2.0" />
+    <PackageReference Include="ReaLTaiizor" Version="3.8.2.1" />
+  </ItemGroup>
+
+  <ItemGroup>
     <ProjectReference Include="..\MM-PCRepository\MM-PCRepository.csproj" />
     <ProjectReference Include="..\MM-PCs\MM-PCDomain.csproj" />
+    <ProjectReference Include="..\TelaMenu\App.csproj" />
   </ItemGroup>
 
 </Project>

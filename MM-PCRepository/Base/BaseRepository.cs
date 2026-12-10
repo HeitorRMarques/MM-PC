@@ -1,6 +1,5 @@
 ﻿
 using AssistenciaRepository.Context;
-using MM_PCRepository.Context;
 using MM_PCs.Base;
 
 namespace AssistenciaRepository.Base
