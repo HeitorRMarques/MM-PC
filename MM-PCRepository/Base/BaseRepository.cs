@@ -1,6 +1,5 @@
 ﻿
 using AssistenciaRepository.Context;
-using Microsoft.EntityFrameworkCore;
 using MM_PCRepository.Context;
 using MM_PCs.Base;
 
