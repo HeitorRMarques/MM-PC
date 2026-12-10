@@ -1,7 +1,7 @@
 ﻿
 using AssistenciaRepository.Context;
-using MM_PCs.Base;
-using 
+using Microsoft.EntityFrameworkCore;
+using MM_PCs.Base; 
 
 namespace AssistenciaRepository.Base
 {

@@ -1,5 +1,6 @@
 ﻿using AssistenciaDomain;
 using AssistenciaRepository.Mapping;
+using Microsoft.EntityFrameworkCore;
 using System.Reflection.Emit;
 
 namespace AssistenciaRepository.Context
