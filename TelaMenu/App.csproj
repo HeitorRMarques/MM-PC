@@ -51,6 +51,12 @@
     <Reference Include="System.Xml" />
   </ItemGroup>
   <ItemGroup>
+    <Compile Include="Base\CadastroBase.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Cadastros\CadastroCliente.cs">
+      <SubType>Form</SubType>
+    </Compile>
     <Compile Include="Cadastros\CadastroClientes.cs">
       <SubType>Form</SubType>
     </Compile>
@@ -63,6 +69,7 @@
     <Compile Include="Cadastros\CadastroProdutos.Designer.cs">
       <DependentUpon>CadastroProdutos.cs</DependentUpon>
     </Compile>
+    <Compile Include="Infra\ConfigureDI.cs" />
     <Compile Include="Menu\Menu.cs">
       <SubType>Form</SubType>
     </Compile>

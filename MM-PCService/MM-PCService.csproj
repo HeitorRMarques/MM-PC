@@ -8,4 +8,9 @@
     <Nullable>enable</Nullable>
   </PropertyGroup>
 
+  <ItemGroup>
+    <ProjectReference Include="..\MM-PCRepository\MM-PCRepository.csproj" />
+    <ProjectReference Include="..\MM-PCs\MM-PCDomain.csproj" />
+  </ItemGroup>
+
 </Project>

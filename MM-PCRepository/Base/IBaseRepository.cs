@@ -1,10 +1,13 @@
-﻿using System;
-using System.Collections.Generic;
-using System.Text;
+﻿using MM_PCs.Base;
 
-namespace MM_PCRepository.Base
+namespace AssistenciaRepository.Base
 {
-    internal interface IBaseRepository
+    public interface IBaseRepository<TEntity> where TEntity : class, IBaseEntity
     {
+        void Inserir(TEntity obj);
+        void Alterar(TEntity obj);
+        void Excluir(int id);
+        TEntity? Selecionar(int id);
+        IList<TEntity> SelecionarTodos();
     }
 }

@@ -9,7 +9,7 @@
   </PropertyGroup>
 
   <ItemGroup>
-    <Folder Include="Mapping\" />
+    <ProjectReference Include="..\MM-PCs\MM-PCDomain.csproj" />
   </ItemGroup>
 
 </Project>
