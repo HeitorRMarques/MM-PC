@@ -12,7 +12,8 @@ namespace AssistenciaRepository.Mapping
             builder.HasKey(x => x.Id);
             builder.Property(x => x.Nome).IsRequired().HasMaxLength(120);
             builder.Property(x => x.Telefone).HasMaxLength(20);
-            builder.Property(x => x.Email).HasMaxLength(120);
+            builder.Property(x => x.Endereco).HasMaxLength(120);
+            builder.Property(x => x.Bairro).HasMaxLength(120);
             builder.Property(x => x.CpfCnpj).HasMaxLength(20);
         }
     }
