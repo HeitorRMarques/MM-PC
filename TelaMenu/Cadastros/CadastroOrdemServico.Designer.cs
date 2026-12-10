@@ -320,6 +320,7 @@
             this.TxtDataEntrada.Font = new System.Drawing.Font("Microsoft Sans Serif", 16F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Pixel);
             this.TxtDataEntrada.HidePromptOnLeave = false;
             this.TxtDataEntrada.HideSelection = true;
+            this.TxtDataEntrada.Hint = "Data de Entrada";
             this.TxtDataEntrada.InsertKeyMode = System.Windows.Forms.InsertKeyMode.Default;
             this.TxtDataEntrada.LeadingIcon = null;
             this.TxtDataEntrada.Location = new System.Drawing.Point(784, 290);
