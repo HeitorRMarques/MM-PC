@@ -32,12 +32,6 @@
             this.btn_ExcluirProduto = new ReaLTaiizor.Controls.MaterialButton();
             this.btn_AdicionarProduto = new ReaLTaiizor.Controls.MaterialButton();
             this.ProdutosdataGridView = new System.Windows.Forms.DataGridView();
-            this.TxtDefeito = new ReaLTaiizor.Controls.MaterialTextBoxEdit();
-            this.ClienteComboBox = new ReaLTaiizor.Controls.MaterialComboBox();
-            this.PecaComboBox = new ReaLTaiizor.Controls.MaterialComboBox();
-            this.StatusComboBox = new ReaLTaiizor.Controls.MaterialComboBox();
-            this.TxtValor = new ReaLTaiizor.Controls.MaterialTextBoxEdit();
-            this.TxtDataEntrada = new ReaLTaiizor.Controls.MaterialMaskedTextBox();
             this.ID = new System.Windows.Forms.DataGridViewTextBoxColumn();
             this.DataAbertura = new System.Windows.Forms.DataGridViewTextBoxColumn();
             this.ClienteNome = new System.Windows.Forms.DataGridViewTextBoxColumn();
@@ -45,6 +39,12 @@
             this.DefitoRelatado = new System.Windows.Forms.DataGridViewTextBoxColumn();
             this.ValorTotal = new System.Windows.Forms.DataGridViewTextBoxColumn();
             this.Status = new System.Windows.Forms.DataGridViewTextBoxColumn();
+            this.TxtDefeito = new ReaLTaiizor.Controls.MaterialTextBoxEdit();
+            this.ClienteComboBox = new ReaLTaiizor.Controls.MaterialComboBox();
+            this.PecaComboBox = new ReaLTaiizor.Controls.MaterialComboBox();
+            this.StatusComboBox = new ReaLTaiizor.Controls.MaterialComboBox();
+            this.TxtValor = new ReaLTaiizor.Controls.MaterialTextBoxEdit();
+            this.TxtDataEntrada = new ReaLTaiizor.Controls.MaterialMaskedTextBox();
             ((System.ComponentModel.ISupportInitialize)(this.ProdutosdataGridView)).BeginInit();
             this.SuspendLayout();
             // 
@@ -129,6 +129,41 @@
             this.ProdutosdataGridView.Size = new System.Drawing.Size(745, 300);
             this.ProdutosdataGridView.TabIndex = 6;
             // 
+            // ID
+            // 
+            this.ID.HeaderText = "ID";
+            this.ID.Name = "ID";
+            // 
+            // DataAbertura
+            // 
+            this.DataAbertura.HeaderText = "Data";
+            this.DataAbertura.Name = "DataAbertura";
+            // 
+            // ClienteNome
+            // 
+            this.ClienteNome.HeaderText = "Cliente";
+            this.ClienteNome.Name = "ClienteNome";
+            // 
+            // ProdutoNome
+            // 
+            this.ProdutoNome.HeaderText = "ProdutoNome";
+            this.ProdutoNome.Name = "ProdutoNome";
+            // 
+            // DefitoRelatado
+            // 
+            this.DefitoRelatado.HeaderText = "Defeito";
+            this.DefitoRelatado.Name = "DefitoRelatado";
+            // 
+            // ValorTotal
+            // 
+            this.ValorTotal.HeaderText = "Valor Total";
+            this.ValorTotal.Name = "ValorTotal";
+            // 
+            // Status
+            // 
+            this.Status.HeaderText = "Status";
+            this.Status.Name = "Status";
+            // 
             // TxtDefeito
             // 
             this.TxtDefeito.AnimateReadOnly = false;
@@ -170,9 +205,10 @@
             this.ClienteComboBox.DropDownHeight = 174;
             this.ClienteComboBox.DropDownStyle = System.Windows.Forms.ComboBoxStyle.DropDownList;
             this.ClienteComboBox.DropDownWidth = 121;
-            this.ClienteComboBox.Font = new System.Drawing.Font("Roboto Medium", 14F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Pixel);
+            this.ClienteComboBox.Font = new System.Drawing.Font("Microsoft Sans Serif", 14F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Pixel);
             this.ClienteComboBox.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(222)))), ((int)(((byte)(0)))), ((int)(((byte)(0)))), ((int)(((byte)(0)))));
             this.ClienteComboBox.FormattingEnabled = true;
+            this.ClienteComboBox.Hint = "Cliente";
             this.ClienteComboBox.IntegralHeight = false;
             this.ClienteComboBox.ItemHeight = 43;
             this.ClienteComboBox.Location = new System.Drawing.Point(784, 71);
@@ -197,6 +233,7 @@
             this.PecaComboBox.Font = new System.Drawing.Font("Microsoft Sans Serif", 14F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Pixel);
             this.PecaComboBox.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(222)))), ((int)(((byte)(0)))), ((int)(((byte)(0)))), ((int)(((byte)(0)))));
             this.PecaComboBox.FormattingEnabled = true;
+            this.PecaComboBox.Hint = "Peça";
             this.PecaComboBox.IntegralHeight = false;
             this.PecaComboBox.ItemHeight = 43;
             this.PecaComboBox.Location = new System.Drawing.Point(784, 144);
@@ -221,6 +258,7 @@
             this.StatusComboBox.Font = new System.Drawing.Font("Microsoft Sans Serif", 14F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Pixel);
             this.StatusComboBox.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(222)))), ((int)(((byte)(0)))), ((int)(((byte)(0)))), ((int)(((byte)(0)))));
             this.StatusComboBox.FormattingEnabled = true;
+            this.StatusComboBox.Hint = "Status";
             this.StatusComboBox.IntegralHeight = false;
             this.StatusComboBox.ItemHeight = 43;
             this.StatusComboBox.Items.AddRange(new object[] {
@@ -279,7 +317,7 @@
             this.TxtDataEntrada.BeepOnError = false;
             this.TxtDataEntrada.CutCopyMaskFormat = System.Windows.Forms.MaskFormat.IncludeLiterals;
             this.TxtDataEntrada.Depth = 0;
-            this.TxtDataEntrada.Font = new System.Drawing.Font("Roboto", 16F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Pixel);
+            this.TxtDataEntrada.Font = new System.Drawing.Font("Microsoft Sans Serif", 16F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Pixel);
             this.TxtDataEntrada.HidePromptOnLeave = false;
             this.TxtDataEntrada.HideSelection = true;
             this.TxtDataEntrada.InsertKeyMode = System.Windows.Forms.InsertKeyMode.Default;
@@ -313,41 +351,6 @@
             this.TxtDataEntrada.TrailingIcon = null;
             this.TxtDataEntrada.UseSystemPasswordChar = false;
             this.TxtDataEntrada.ValidatingType = null;
-            // 
-            // ID
-            // 
-            this.ID.HeaderText = "ID";
-            this.ID.Name = "ID";
-            // 
-            // DataAbertura
-            // 
-            this.DataAbertura.HeaderText = "Data";
-            this.DataAbertura.Name = "DataAbertura";
-            // 
-            // ClienteNome
-            // 
-            this.ClienteNome.HeaderText = "Cliente";
-            this.ClienteNome.Name = "ClienteNome";
-            // 
-            // ProdutoNome
-            // 
-            this.ProdutoNome.HeaderText = "ProdutoNome";
-            this.ProdutoNome.Name = "ProdutoNome";
-            // 
-            // DefitoRelatado
-            // 
-            this.DefitoRelatado.HeaderText = "Defeito";
-            this.DefitoRelatado.Name = "DefitoRelatado";
-            // 
-            // ValorTotal
-            // 
-            this.ValorTotal.HeaderText = "Valor Total";
-            this.ValorTotal.Name = "ValorTotal";
-            // 
-            // Status
-            // 
-            this.Status.HeaderText = "Status";
-            this.Status.Name = "Status";
             // 
             // Forms_CadastroOrdemServico
             // 
