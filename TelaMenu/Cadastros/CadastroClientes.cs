@@ -8,38 +8,6 @@ using AssistenciaDomain;
 using AssistenciaService.Base;
 using AssistenciaService.Validators;
 
-namespace 
-{
-    public partial class Forms_CadastroClientes : MaterialForm
-    {
-        public Forms_CadastroClientes()
-        {
-            InitializeComponent();
-        }
-
-        private void CadastroClientes_Load(object sender, System.EventArgs e)
-        {
-
-        }
-
-        private void btn_Adicionar_Click(object sender, System.EventArgs e)
-        {
-
-        }
-
-        private void btn_Excluir_Click(object sender, System.EventArgs e)
-        {
-
-        }
-
-        private void btn_Cancelar_Click(object sender, System.EventArgs e)
-        {
-
-        }
-    }
-}
-
-
 namespace TelaMenu.Cadastros
 {
     public partial class CadastroClientes : MaterialForm
@@ -137,6 +105,11 @@ namespace TelaMenu.Cadastros
         private void btn_Cancelar_Click(object? sender, EventArgs e)
         {
             Close();
+        }
+
+        private void ClientedataGridView_CellContentClick(object sender, DataGridViewCellEventArgs e)
+        {
+
         }
     }
 }

@@ -1,6 +1,6 @@
 ﻿namespace TelaMenu.Cadastros
 {
-    partial class Forms_CadastroClientes
+    partial class CadastroClientes
     {
         /// <summary>
         /// Required designer variable.
@@ -32,14 +32,17 @@
             this.btn_Cancelar = new ReaLTaiizor.Controls.MaterialButton();
             this.btn_AdicionarCliente = new ReaLTaiizor.Controls.MaterialButton();
             this.ClientedataGridView = new System.Windows.Forms.DataGridView();
-            this.dataGridView2 = new System.Windows.Forms.DataGridView();
             this.TxtNome = new ReaLTaiizor.Controls.MaterialTextBoxEdit();
             this.TxtTelefone = new ReaLTaiizor.Controls.MaterialTextBoxEdit();
             this.TxtCPF = new ReaLTaiizor.Controls.MaterialTextBoxEdit();
             this.TxtEndereco = new ReaLTaiizor.Controls.MaterialTextBoxEdit();
             this.TxtBairro = new ReaLTaiizor.Controls.MaterialTextBoxEdit();
+            this.Nome = new System.Windows.Forms.DataGridViewTextBoxColumn();
+            this.Telefone = new System.Windows.Forms.DataGridViewTextBoxColumn();
+            this.CPF = new System.Windows.Forms.DataGridViewTextBoxColumn();
+            this.Endereco = new System.Windows.Forms.DataGridViewTextBoxColumn();
+            this.Bairro = new System.Windows.Forms.DataGridViewTextBoxColumn();
             ((System.ComponentModel.ISupportInitialize)(this.ClientedataGridView)).BeginInit();
-            ((System.ComponentModel.ISupportInitialize)(this.dataGridView2)).BeginInit();
             this.SuspendLayout();
             // 
             // btn_Excluir
@@ -51,7 +54,7 @@
             this.btn_Excluir.HighEmphasis = true;
             this.btn_Excluir.Icon = null;
             this.btn_Excluir.IconType = ReaLTaiizor.Controls.MaterialButton.MaterialIconType.Rebase;
-            this.btn_Excluir.Location = new System.Drawing.Point(561, 395);
+            this.btn_Excluir.Location = new System.Drawing.Point(335, 395);
             this.btn_Excluir.Margin = new System.Windows.Forms.Padding(12);
             this.btn_Excluir.MouseState = ReaLTaiizor.Helper.MaterialDrawHelper.MaterialMouseState.HOVER;
             this.btn_Excluir.Name = "btn_Excluir";
@@ -73,7 +76,7 @@
             this.btn_Cancelar.HighEmphasis = true;
             this.btn_Cancelar.Icon = null;
             this.btn_Cancelar.IconType = ReaLTaiizor.Controls.MaterialButton.MaterialIconType.Rebase;
-            this.btn_Cancelar.Location = new System.Drawing.Point(685, 395);
+            this.btn_Cancelar.Location = new System.Drawing.Point(459, 395);
             this.btn_Cancelar.Margin = new System.Windows.Forms.Padding(12);
             this.btn_Cancelar.MouseState = ReaLTaiizor.Helper.MaterialDrawHelper.MaterialMouseState.HOVER;
             this.btn_Cancelar.Name = "btn_Cancelar";
@@ -95,7 +98,7 @@
             this.btn_AdicionarCliente.HighEmphasis = true;
             this.btn_AdicionarCliente.Icon = null;
             this.btn_AdicionarCliente.IconType = ReaLTaiizor.Controls.MaterialButton.MaterialIconType.Rebase;
-            this.btn_AdicionarCliente.Location = new System.Drawing.Point(437, 395);
+            this.btn_AdicionarCliente.Location = new System.Drawing.Point(211, 395);
             this.btn_AdicionarCliente.Margin = new System.Windows.Forms.Padding(12);
             this.btn_AdicionarCliente.MouseState = ReaLTaiizor.Helper.MaterialDrawHelper.MaterialMouseState.HOVER;
             this.btn_AdicionarCliente.Name = "btn_AdicionarCliente";
@@ -111,19 +114,18 @@
             // ClientedataGridView
             // 
             this.ClientedataGridView.ColumnHeadersHeightSizeMode = System.Windows.Forms.DataGridViewColumnHeadersHeightSizeMode.AutoSize;
+            this.ClientedataGridView.Columns.AddRange(new System.Windows.Forms.DataGridViewColumn[] {
+            this.Nome,
+            this.Telefone,
+            this.CPF,
+            this.Endereco,
+            this.Bairro});
             this.ClientedataGridView.Location = new System.Drawing.Point(15, 71);
             this.ClientedataGridView.Margin = new System.Windows.Forms.Padding(12);
             this.ClientedataGridView.Name = "ClientedataGridView";
-            this.ClientedataGridView.Size = new System.Drawing.Size(770, 300);
+            this.ClientedataGridView.Size = new System.Drawing.Size(544, 300);
             this.ClientedataGridView.TabIndex = 3;
-            // 
-            // dataGridView2
-            // 
-            this.dataGridView2.ColumnHeadersHeightSizeMode = System.Windows.Forms.DataGridViewColumnHeadersHeightSizeMode.AutoSize;
-            this.dataGridView2.Location = new System.Drawing.Point(370, 406);
-            this.dataGridView2.Name = "dataGridView2";
-            this.dataGridView2.Size = new System.Drawing.Size(8, 8);
-            this.dataGridView2.TabIndex = 4;
+            this.ClientedataGridView.CellContentClick += new System.Windows.Forms.DataGridViewCellEventHandler(this.ClientedataGridView_CellContentClick);
             // 
             // TxtNome
             // 
@@ -136,7 +138,7 @@
             this.TxtNome.Font = new System.Drawing.Font("Microsoft Sans Serif", 16F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Pixel);
             this.TxtNome.HideSelection = true;
             this.TxtNome.LeadingIcon = null;
-            this.TxtNome.Location = new System.Drawing.Point(809, 76);
+            this.TxtNome.Location = new System.Drawing.Point(583, 71);
             this.TxtNome.Margin = new System.Windows.Forms.Padding(12);
             this.TxtNome.MaxLength = 32767;
             this.TxtNome.MouseState = ReaLTaiizor.Helper.MaterialDrawHelper.MaterialMouseState.OUT;
@@ -168,7 +170,7 @@
             this.TxtTelefone.Font = new System.Drawing.Font("Microsoft Sans Serif", 16F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Pixel);
             this.TxtTelefone.HideSelection = true;
             this.TxtTelefone.LeadingIcon = null;
-            this.TxtTelefone.Location = new System.Drawing.Point(809, 148);
+            this.TxtTelefone.Location = new System.Drawing.Point(583, 143);
             this.TxtTelefone.Margin = new System.Windows.Forms.Padding(12);
             this.TxtTelefone.MaxLength = 32767;
             this.TxtTelefone.MouseState = ReaLTaiizor.Helper.MaterialDrawHelper.MaterialMouseState.OUT;
@@ -200,7 +202,7 @@
             this.TxtCPF.Font = new System.Drawing.Font("Microsoft Sans Serif", 16F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Pixel);
             this.TxtCPF.HideSelection = true;
             this.TxtCPF.LeadingIcon = null;
-            this.TxtCPF.Location = new System.Drawing.Point(809, 220);
+            this.TxtCPF.Location = new System.Drawing.Point(583, 215);
             this.TxtCPF.Margin = new System.Windows.Forms.Padding(12);
             this.TxtCPF.MaxLength = 32767;
             this.TxtCPF.MouseState = ReaLTaiizor.Helper.MaterialDrawHelper.MaterialMouseState.OUT;
@@ -232,7 +234,7 @@
             this.TxtEndereco.Font = new System.Drawing.Font("Microsoft Sans Serif", 16F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Pixel);
             this.TxtEndereco.HideSelection = true;
             this.TxtEndereco.LeadingIcon = null;
-            this.TxtEndereco.Location = new System.Drawing.Point(809, 292);
+            this.TxtEndereco.Location = new System.Drawing.Point(583, 287);
             this.TxtEndereco.Margin = new System.Windows.Forms.Padding(12);
             this.TxtEndereco.MaxLength = 32767;
             this.TxtEndereco.MouseState = ReaLTaiizor.Helper.MaterialDrawHelper.MaterialMouseState.OUT;
@@ -264,7 +266,7 @@
             this.TxtBairro.Font = new System.Drawing.Font("Microsoft Sans Serif", 16F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Pixel);
             this.TxtBairro.HideSelection = true;
             this.TxtBairro.LeadingIcon = null;
-            this.TxtBairro.Location = new System.Drawing.Point(809, 364);
+            this.TxtBairro.Location = new System.Drawing.Point(583, 359);
             this.TxtBairro.Margin = new System.Windows.Forms.Padding(12);
             this.TxtBairro.MaxLength = 32767;
             this.TxtBairro.MouseState = ReaLTaiizor.Helper.MaterialDrawHelper.MaterialMouseState.OUT;
@@ -285,26 +287,48 @@
             this.TxtBairro.TrailingIcon = null;
             this.TxtBairro.UseSystemPasswordChar = false;
             // 
-            // Forms_CadastroClientes
+            // Nome
+            // 
+            this.Nome.HeaderText = "Nome";
+            this.Nome.Name = "Nome";
+            // 
+            // Telefone
+            // 
+            this.Telefone.HeaderText = "Telefone";
+            this.Telefone.Name = "Telefone";
+            // 
+            // CPF
+            // 
+            this.CPF.HeaderText = "CPF";
+            this.CPF.Name = "CPF";
+            // 
+            // Endereco
+            // 
+            this.Endereco.HeaderText = "Endereço";
+            this.Endereco.Name = "Endereco";
+            // 
+            // Bairro
+            // 
+            this.Bairro.HeaderText = "Column1";
+            this.Bairro.Name = "Bairro";
+            // 
+            // CadastroClientes
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
-            this.ClientSize = new System.Drawing.Size(1076, 450);
+            this.ClientSize = new System.Drawing.Size(850, 450);
             this.Controls.Add(this.TxtBairro);
             this.Controls.Add(this.TxtEndereco);
             this.Controls.Add(this.TxtCPF);
             this.Controls.Add(this.TxtTelefone);
             this.Controls.Add(this.TxtNome);
-            this.Controls.Add(this.dataGridView2);
             this.Controls.Add(this.ClientedataGridView);
             this.Controls.Add(this.btn_Cancelar);
             this.Controls.Add(this.btn_Excluir);
             this.Controls.Add(this.btn_AdicionarCliente);
-            this.Name = "Forms_CadastroClientes";
+            this.Name = "CadastroClientes";
             this.Text = "Cadastro de Clientes";
-            this.Load += new System.EventHandler(this.CadastroClientes_Load);
             ((System.ComponentModel.ISupportInitialize)(this.ClientedataGridView)).EndInit();
-            ((System.ComponentModel.ISupportInitialize)(this.dataGridView2)).EndInit();
             this.ResumeLayout(false);
 
         }
@@ -314,11 +338,15 @@
         private ReaLTaiizor.Controls.MaterialButton btn_Cancelar;
         private ReaLTaiizor.Controls.MaterialButton btn_AdicionarCliente;
         private System.Windows.Forms.DataGridView ClientedataGridView;
-        private System.Windows.Forms.DataGridView dataGridView2;
         private ReaLTaiizor.Controls.MaterialTextBoxEdit TxtNome;
         private ReaLTaiizor.Controls.MaterialTextBoxEdit TxtTelefone;
         private ReaLTaiizor.Controls.MaterialTextBoxEdit TxtCPF;
         private ReaLTaiizor.Controls.MaterialTextBoxEdit TxtEndereco;
         private ReaLTaiizor.Controls.MaterialTextBoxEdit TxtBairro;
+        private System.Windows.Forms.DataGridViewTextBoxColumn Nome;
+        private System.Windows.Forms.DataGridViewTextBoxColumn Telefone;
+        private System.Windows.Forms.DataGridViewTextBoxColumn CPF;
+        private System.Windows.Forms.DataGridViewTextBoxColumn Endereco;
+        private System.Windows.Forms.DataGridViewTextBoxColumn Bairro;
     }
 }
