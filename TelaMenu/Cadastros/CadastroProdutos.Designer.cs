@@ -102,7 +102,7 @@
             // ProdutosdataGridView
             // 
             this.ProdutosdataGridView.ColumnHeadersHeightSizeMode = System.Windows.Forms.DataGridViewColumnHeadersHeightSizeMode.AutoSize;
-            this.ProdutosdataGridView.Location = new System.Drawing.Point(15, 76);
+            this.ProdutosdataGridView.Location = new System.Drawing.Point(15, 71);
             this.ProdutosdataGridView.Margin = new System.Windows.Forms.Padding(12);
             this.ProdutosdataGridView.Name = "ProdutosdataGridView";
             this.ProdutosdataGridView.Size = new System.Drawing.Size(770, 300);

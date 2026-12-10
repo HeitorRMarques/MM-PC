@@ -33,13 +33,13 @@
             this.btn_AdicionarCliente = new ReaLTaiizor.Controls.MaterialButton();
             this.ClientedataGridView = new System.Windows.Forms.DataGridView();
             this.dataGridView2 = new System.Windows.Forms.DataGridView();
+            this.CPF = new System.Windows.Forms.TextBox();
             ((System.ComponentModel.ISupportInitialize)(this.ClientedataGridView)).BeginInit();
             ((System.ComponentModel.ISupportInitialize)(this.dataGridView2)).BeginInit();
             this.SuspendLayout();
             // 
             // btn_Excluir
             // 
-            this.btn_Excluir.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Bottom | System.Windows.Forms.AnchorStyles.Right)));
             this.btn_Excluir.AutoSize = false;
             this.btn_Excluir.AutoSizeMode = System.Windows.Forms.AutoSizeMode.GrowAndShrink;
             this.btn_Excluir.Density = ReaLTaiizor.Controls.MaterialButton.MaterialButtonDensity.Default;
@@ -62,7 +62,6 @@
             // 
             // btn_Cancelar
             // 
-            this.btn_Cancelar.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Bottom | System.Windows.Forms.AnchorStyles.Right)));
             this.btn_Cancelar.AutoSize = false;
             this.btn_Cancelar.AutoSizeMode = System.Windows.Forms.AutoSizeMode.GrowAndShrink;
             this.btn_Cancelar.Density = ReaLTaiizor.Controls.MaterialButton.MaterialButtonDensity.Default;
@@ -85,7 +84,6 @@
             // 
             // btn_AdicionarCliente
             // 
-            this.btn_AdicionarCliente.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Bottom | System.Windows.Forms.AnchorStyles.Right)));
             this.btn_AdicionarCliente.AutoSize = false;
             this.btn_AdicionarCliente.AutoSizeMode = System.Windows.Forms.AutoSizeMode.GrowAndShrink;
             this.btn_AdicionarCliente.Density = ReaLTaiizor.Controls.MaterialButton.MaterialButtonDensity.Default;
@@ -109,7 +107,7 @@
             // ClientedataGridView
             // 
             this.ClientedataGridView.ColumnHeadersHeightSizeMode = System.Windows.Forms.DataGridViewColumnHeadersHeightSizeMode.AutoSize;
-            this.ClientedataGridView.Location = new System.Drawing.Point(15, 76);
+            this.ClientedataGridView.Location = new System.Drawing.Point(15, 71);
             this.ClientedataGridView.Margin = new System.Windows.Forms.Padding(12);
             this.ClientedataGridView.Name = "ClientedataGridView";
             this.ClientedataGridView.Size = new System.Drawing.Size(770, 300);
@@ -123,11 +121,20 @@
             this.dataGridView2.Size = new System.Drawing.Size(8, 8);
             this.dataGridView2.TabIndex = 4;
             // 
+            // CPF
+            // 
+            this.CPF.Location = new System.Drawing.Point(831, 96);
+            this.CPF.Margin = new System.Windows.Forms.Padding(12);
+            this.CPF.Name = "CPF";
+            this.CPF.Size = new System.Drawing.Size(100, 20);
+            this.CPF.TabIndex = 5;
+            // 
             // Forms_CadastroClientes
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
-            this.ClientSize = new System.Drawing.Size(800, 450);
+            this.ClientSize = new System.Drawing.Size(1400, 450);
+            this.Controls.Add(this.CPF);
             this.Controls.Add(this.dataGridView2);
             this.Controls.Add(this.ClientedataGridView);
             this.Controls.Add(this.btn_Cancelar);
@@ -139,6 +146,7 @@
             ((System.ComponentModel.ISupportInitialize)(this.ClientedataGridView)).EndInit();
             ((System.ComponentModel.ISupportInitialize)(this.dataGridView2)).EndInit();
             this.ResumeLayout(false);
+            this.PerformLayout();
 
         }
 
@@ -148,5 +156,6 @@
         private ReaLTaiizor.Controls.MaterialButton btn_AdicionarCliente;
         private System.Windows.Forms.DataGridView ClientedataGridView;
         private System.Windows.Forms.DataGridView dataGridView2;
+        private System.Windows.Forms.TextBox CPF;
     }
 }

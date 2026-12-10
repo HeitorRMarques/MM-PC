@@ -102,7 +102,7 @@
             // ProdutosdataGridView
             // 
             this.ProdutosdataGridView.ColumnHeadersHeightSizeMode = System.Windows.Forms.DataGridViewColumnHeadersHeightSizeMode.AutoSize;
-            this.ProdutosdataGridView.Location = new System.Drawing.Point(15, 76);
+            this.ProdutosdataGridView.Location = new System.Drawing.Point(15, 71);
             this.ProdutosdataGridView.Margin = new System.Windows.Forms.Padding(12);
             this.ProdutosdataGridView.Name = "ProdutosdataGridView";
             this.ProdutosdataGridView.Size = new System.Drawing.Size(770, 300);
@@ -112,7 +112,7 @@
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
-            this.ClientSize = new System.Drawing.Size(800, 450);
+            this.ClientSize = new System.Drawing.Size(1400, 450);
             this.Controls.Add(this.ProdutosdataGridView);
             this.Controls.Add(this.btn_CancelarProduto);
             this.Controls.Add(this.btn_ExcluirProduto);
