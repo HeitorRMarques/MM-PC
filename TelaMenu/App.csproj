@@ -147,5 +147,15 @@
   <ItemGroup>
     <None Include="Resources\images %281%29.jpg" />
   </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\MM-PCRepository\MM-PCRepository.csproj">
+      <Project>{2d018bfe-bbe5-4376-bb5e-bd88cfc16441}</Project>
+      <Name>MM-PCRepository</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\MM-PCs\MM-PCDomain.csproj">
+      <Project>{e6589fd7-ab46-4500-bd4a-fe882234c4f8}</Project>
+      <Name>MM-PCDomain</Name>
+    </ProjectReference>
+  </ItemGroup>
   <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
 </Project>

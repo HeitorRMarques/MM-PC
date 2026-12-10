@@ -8,12 +8,13 @@ using AssistenciaDomain;
 using AssistenciaService.Base;
 using AssistenciaService.Validators;
 
+
 namespace TelaMenu.Cadastros
 {
-    public partial class CadastroClientes : MaterialForm
+    public partial class CadastroClientes : Form
     {
         private readonly IBaseService<Cliente> _clienteService;
-        private readonly BindingList<Cliente> _listaClientes = new();
+        private readonly BindingList<Cliente> _clientes = new();
 
         public CadastroClientes(IBaseService<Cliente> clienteService)
         {
@@ -25,19 +26,32 @@ namespace TelaMenu.Cadastros
 
         private void ConfigurarGrid()
         {
-            dgvClientes.AutoGenerateColumns = true;
-            dgvClientes.SelectionMode = DataGridViewSelectionMode.FullRowSelect;
+            dgvClientes.AutoGenerateColumns = false;
+            dgvClientes.AllowUserToAddRows = false;
             dgvClientes.MultiSelect = false;
             dgvClientes.ReadOnly = true;
-            dgvClientes.DataSource = _listaClientes;
+            dgvClientes.SelectionMode = DataGridViewSelectionMode.FullRowSelect;
+
+            // Mapeia as colunas existentes na grelha (Nome, Telefone, CPF, Endereço, Column1 -> Bairro)
+            if (dgvClientes.Columns.Count >= 5)
+            {
+                dgvClientes.Columns[0].DataPropertyName = nameof(Cliente.Nome);
+                dgvClientes.Columns[1].DataPropertyName = nameof(Cliente.Telefone);
+                dgvClientes.Columns[2].DataPropertyName = nameof(Cliente.CpfCnpj);
+                dgvClientes.Columns[3].DataPropertyName = nameof(Cliente.Endereco);
+                dgvClientes.Columns[4].DataPropertyName = nameof(Cliente.Bairro);
+                dgvClientes.Columns[4].HeaderText = "Bairro";
+            }
+
+            dgvClientes.DataSource = _clientes;
         }
 
         private void CarregarClientes()
         {
-            _listaClientes.Clear();
+            _clientes.Clear();
             foreach (var cliente in _clienteService.SelecionarTodos())
             {
-                _listaClientes.Add(cliente);
+                _clientes.Add(cliente);
             }
         }
 
@@ -51,7 +65,7 @@ namespace TelaMenu.Cadastros
             txtNomeCompleto.Focus();
         }
 
-        private void btn_Adicionar_Click(object? sender, EventArgs e)
+        private void btnAdicionar_Click(object? sender, EventArgs e)
         {
             try
             {
@@ -64,8 +78,8 @@ namespace TelaMenu.Cadastros
                     Bairro = txtBairro.Text.Trim()
                 };
 
-                var clienteSalvo = _clienteService.Inserir<ClienteValidator>(novoCliente);
-                _listaClientes.Add(clienteSalvo);
+                var salvo = _clienteService.Inserir<ClienteValidator>(novoCliente);
+                _clientes.Add(salvo);
                 LimparCampos();
             }
             catch (Exception ex)
@@ -74,26 +88,26 @@ namespace TelaMenu.Cadastros
             }
         }
 
-        private void btn_Excluir_Click(object? sender, EventArgs e)
+        private void btnExcluir_Click(object? sender, EventArgs e)
         {
             if (dgvClientes.CurrentRow?.DataBoundItem is not Cliente selecionado)
             {
-                MessageBox.Show("Selecione um cliente na tabela para excluir.", "Atenção", MessageBoxButtons.OK, MessageBoxIcon.Information);
+                MessageBox.Show("Seleciona um cliente na tabela para excluir.", "Aviso", MessageBoxButtons.OK, MessageBoxIcon.Information);
                 return;
             }
 
-            var confirmacao = MessageBox.Show(
-                $"Deseja realmente excluir '{selecionado.Nome}'?",
+            var resposta = MessageBox.Show(
+                $"Desejas mesmo excluir o cliente '{selecionado.Nome}'?",
                 "Confirmar exclusão",
                 MessageBoxButtons.YesNo,
                 MessageBoxIcon.Question);
 
-            if (confirmacao == DialogResult.Yes)
+            if (resposta == DialogResult.Yes)
             {
                 try
                 {
                     _clienteService.Excluir(selecionado.Id);
-                    _listaClientes.Remove(selecionado);
+                    _clientes.Remove(selecionado);
                 }
                 catch (Exception ex)
                 {
@@ -102,14 +116,9 @@ namespace TelaMenu.Cadastros
             }
         }
 
-        private void btn_Cancelar_Click(object? sender, EventArgs e)
+        private void btnCancelar_Click(object? sender, EventArgs e)
         {
             Close();
-        }
-
-        private void ClientedataGridView_CellContentClick(object sender, DataGridViewCellEventArgs e)
-        {
-
         }
     }
 }
