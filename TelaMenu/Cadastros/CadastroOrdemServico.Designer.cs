@@ -32,12 +32,19 @@
             this.btn_ExcluirProduto = new ReaLTaiizor.Controls.MaterialButton();
             this.btn_AdicionarProduto = new ReaLTaiizor.Controls.MaterialButton();
             this.ProdutosdataGridView = new System.Windows.Forms.DataGridView();
-            this.TxtBairro = new ReaLTaiizor.Controls.MaterialTextBoxEdit();
-            this.TxtEndereco = new ReaLTaiizor.Controls.MaterialTextBoxEdit();
-            this.TxtCPF = new ReaLTaiizor.Controls.MaterialTextBoxEdit();
-            this.TxtTelefone = new ReaLTaiizor.Controls.MaterialTextBoxEdit();
-            this.TxtNome = new ReaLTaiizor.Controls.MaterialTextBoxEdit();
+            this.TxtDefeito = new ReaLTaiizor.Controls.MaterialTextBoxEdit();
             this.ClienteComboBox = new ReaLTaiizor.Controls.MaterialComboBox();
+            this.PecaComboBox = new ReaLTaiizor.Controls.MaterialComboBox();
+            this.StatusComboBox = new ReaLTaiizor.Controls.MaterialComboBox();
+            this.TxtValor = new ReaLTaiizor.Controls.MaterialTextBoxEdit();
+            this.TxtDataEntrada = new ReaLTaiizor.Controls.MaterialMaskedTextBox();
+            this.ID = new System.Windows.Forms.DataGridViewTextBoxColumn();
+            this.DataAbertura = new System.Windows.Forms.DataGridViewTextBoxColumn();
+            this.ClienteNome = new System.Windows.Forms.DataGridViewTextBoxColumn();
+            this.ProdutoNome = new System.Windows.Forms.DataGridViewTextBoxColumn();
+            this.DefitoRelatado = new System.Windows.Forms.DataGridViewTextBoxColumn();
+            this.ValorTotal = new System.Windows.Forms.DataGridViewTextBoxColumn();
+            this.Status = new System.Windows.Forms.DataGridViewTextBoxColumn();
             ((System.ComponentModel.ISupportInitialize)(this.ProdutosdataGridView)).BeginInit();
             this.SuspendLayout();
             // 
@@ -50,7 +57,7 @@
             this.btn_CancelarProduto.HighEmphasis = true;
             this.btn_CancelarProduto.Icon = null;
             this.btn_CancelarProduto.IconType = ReaLTaiizor.Controls.MaterialButton.MaterialIconType.Rebase;
-            this.btn_CancelarProduto.Location = new System.Drawing.Point(685, 395);
+            this.btn_CancelarProduto.Location = new System.Drawing.Point(660, 395);
             this.btn_CancelarProduto.Margin = new System.Windows.Forms.Padding(12);
             this.btn_CancelarProduto.MouseState = ReaLTaiizor.Helper.MaterialDrawHelper.MaterialMouseState.HOVER;
             this.btn_CancelarProduto.Name = "btn_CancelarProduto";
@@ -72,7 +79,7 @@
             this.btn_ExcluirProduto.HighEmphasis = true;
             this.btn_ExcluirProduto.Icon = null;
             this.btn_ExcluirProduto.IconType = ReaLTaiizor.Controls.MaterialButton.MaterialIconType.Rebase;
-            this.btn_ExcluirProduto.Location = new System.Drawing.Point(561, 395);
+            this.btn_ExcluirProduto.Location = new System.Drawing.Point(536, 395);
             this.btn_ExcluirProduto.Margin = new System.Windows.Forms.Padding(12);
             this.btn_ExcluirProduto.MouseState = ReaLTaiizor.Helper.MaterialDrawHelper.MaterialMouseState.HOVER;
             this.btn_ExcluirProduto.Name = "btn_ExcluirProduto";
@@ -93,7 +100,7 @@
             this.btn_AdicionarProduto.HighEmphasis = true;
             this.btn_AdicionarProduto.Icon = null;
             this.btn_AdicionarProduto.IconType = ReaLTaiizor.Controls.MaterialButton.MaterialIconType.Rebase;
-            this.btn_AdicionarProduto.Location = new System.Drawing.Point(437, 395);
+            this.btn_AdicionarProduto.Location = new System.Drawing.Point(412, 395);
             this.btn_AdicionarProduto.Margin = new System.Windows.Forms.Padding(12);
             this.btn_AdicionarProduto.MouseState = ReaLTaiizor.Helper.MaterialDrawHelper.MaterialMouseState.HOVER;
             this.btn_AdicionarProduto.Name = "btn_AdicionarProduto";
@@ -108,171 +115,51 @@
             // ProdutosdataGridView
             // 
             this.ProdutosdataGridView.ColumnHeadersHeightSizeMode = System.Windows.Forms.DataGridViewColumnHeadersHeightSizeMode.AutoSize;
+            this.ProdutosdataGridView.Columns.AddRange(new System.Windows.Forms.DataGridViewColumn[] {
+            this.ID,
+            this.DataAbertura,
+            this.ClienteNome,
+            this.ProdutoNome,
+            this.DefitoRelatado,
+            this.ValorTotal,
+            this.Status});
             this.ProdutosdataGridView.Location = new System.Drawing.Point(15, 71);
             this.ProdutosdataGridView.Margin = new System.Windows.Forms.Padding(12);
             this.ProdutosdataGridView.Name = "ProdutosdataGridView";
-            this.ProdutosdataGridView.Size = new System.Drawing.Size(770, 300);
+            this.ProdutosdataGridView.Size = new System.Drawing.Size(745, 300);
             this.ProdutosdataGridView.TabIndex = 6;
             // 
-            // TxtBairro
+            // TxtDefeito
             // 
-            this.TxtBairro.AnimateReadOnly = false;
-            this.TxtBairro.AutoCompleteMode = System.Windows.Forms.AutoCompleteMode.None;
-            this.TxtBairro.AutoCompleteSource = System.Windows.Forms.AutoCompleteSource.None;
-            this.TxtBairro.BackgroundImageLayout = System.Windows.Forms.ImageLayout.None;
-            this.TxtBairro.CharacterCasing = System.Windows.Forms.CharacterCasing.Normal;
-            this.TxtBairro.Depth = 0;
-            this.TxtBairro.Font = new System.Drawing.Font("Microsoft Sans Serif", 16F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Pixel);
-            this.TxtBairro.HideSelection = true;
-            this.TxtBairro.LeadingIcon = null;
-            this.TxtBairro.Location = new System.Drawing.Point(809, 359);
-            this.TxtBairro.Margin = new System.Windows.Forms.Padding(12);
-            this.TxtBairro.MaxLength = 32767;
-            this.TxtBairro.MouseState = ReaLTaiizor.Helper.MaterialDrawHelper.MaterialMouseState.OUT;
-            this.TxtBairro.Name = "TxtBairro";
-            this.TxtBairro.PasswordChar = '\0';
-            this.TxtBairro.PrefixSuffixText = null;
-            this.TxtBairro.ReadOnly = false;
-            this.TxtBairro.RightToLeft = System.Windows.Forms.RightToLeft.No;
-            this.TxtBairro.SelectedText = "";
-            this.TxtBairro.SelectionLength = 0;
-            this.TxtBairro.SelectionStart = 0;
-            this.TxtBairro.ShortcutsEnabled = true;
-            this.TxtBairro.Size = new System.Drawing.Size(250, 48);
-            this.TxtBairro.TabIndex = 14;
-            this.TxtBairro.TabStop = false;
-            this.TxtBairro.Text = "Bairro";
-            this.TxtBairro.TextAlign = System.Windows.Forms.HorizontalAlignment.Left;
-            this.TxtBairro.TrailingIcon = null;
-            this.TxtBairro.UseSystemPasswordChar = false;
-            // 
-            // TxtEndereco
-            // 
-            this.TxtEndereco.AnimateReadOnly = false;
-            this.TxtEndereco.AutoCompleteMode = System.Windows.Forms.AutoCompleteMode.None;
-            this.TxtEndereco.AutoCompleteSource = System.Windows.Forms.AutoCompleteSource.None;
-            this.TxtEndereco.BackgroundImageLayout = System.Windows.Forms.ImageLayout.None;
-            this.TxtEndereco.CharacterCasing = System.Windows.Forms.CharacterCasing.Normal;
-            this.TxtEndereco.Depth = 0;
-            this.TxtEndereco.Font = new System.Drawing.Font("Microsoft Sans Serif", 16F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Pixel);
-            this.TxtEndereco.HideSelection = true;
-            this.TxtEndereco.LeadingIcon = null;
-            this.TxtEndereco.Location = new System.Drawing.Point(809, 287);
-            this.TxtEndereco.Margin = new System.Windows.Forms.Padding(12);
-            this.TxtEndereco.MaxLength = 32767;
-            this.TxtEndereco.MouseState = ReaLTaiizor.Helper.MaterialDrawHelper.MaterialMouseState.OUT;
-            this.TxtEndereco.Name = "TxtEndereco";
-            this.TxtEndereco.PasswordChar = '\0';
-            this.TxtEndereco.PrefixSuffixText = null;
-            this.TxtEndereco.ReadOnly = false;
-            this.TxtEndereco.RightToLeft = System.Windows.Forms.RightToLeft.No;
-            this.TxtEndereco.SelectedText = "";
-            this.TxtEndereco.SelectionLength = 0;
-            this.TxtEndereco.SelectionStart = 0;
-            this.TxtEndereco.ShortcutsEnabled = true;
-            this.TxtEndereco.Size = new System.Drawing.Size(250, 48);
-            this.TxtEndereco.TabIndex = 13;
-            this.TxtEndereco.TabStop = false;
-            this.TxtEndereco.Text = "Endereço";
-            this.TxtEndereco.TextAlign = System.Windows.Forms.HorizontalAlignment.Left;
-            this.TxtEndereco.TrailingIcon = null;
-            this.TxtEndereco.UseSystemPasswordChar = false;
-            // 
-            // TxtCPF
-            // 
-            this.TxtCPF.AnimateReadOnly = false;
-            this.TxtCPF.AutoCompleteMode = System.Windows.Forms.AutoCompleteMode.None;
-            this.TxtCPF.AutoCompleteSource = System.Windows.Forms.AutoCompleteSource.None;
-            this.TxtCPF.BackgroundImageLayout = System.Windows.Forms.ImageLayout.None;
-            this.TxtCPF.CharacterCasing = System.Windows.Forms.CharacterCasing.Normal;
-            this.TxtCPF.Depth = 0;
-            this.TxtCPF.Font = new System.Drawing.Font("Microsoft Sans Serif", 16F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Pixel);
-            this.TxtCPF.HideSelection = true;
-            this.TxtCPF.LeadingIcon = null;
-            this.TxtCPF.Location = new System.Drawing.Point(809, 215);
-            this.TxtCPF.Margin = new System.Windows.Forms.Padding(12);
-            this.TxtCPF.MaxLength = 32767;
-            this.TxtCPF.MouseState = ReaLTaiizor.Helper.MaterialDrawHelper.MaterialMouseState.OUT;
-            this.TxtCPF.Name = "TxtCPF";
-            this.TxtCPF.PasswordChar = '\0';
-            this.TxtCPF.PrefixSuffixText = null;
-            this.TxtCPF.ReadOnly = false;
-            this.TxtCPF.RightToLeft = System.Windows.Forms.RightToLeft.No;
-            this.TxtCPF.SelectedText = "";
-            this.TxtCPF.SelectionLength = 0;
-            this.TxtCPF.SelectionStart = 0;
-            this.TxtCPF.ShortcutsEnabled = true;
-            this.TxtCPF.Size = new System.Drawing.Size(250, 48);
-            this.TxtCPF.TabIndex = 12;
-            this.TxtCPF.TabStop = false;
-            this.TxtCPF.Text = "CPF";
-            this.TxtCPF.TextAlign = System.Windows.Forms.HorizontalAlignment.Left;
-            this.TxtCPF.TrailingIcon = null;
-            this.TxtCPF.UseSystemPasswordChar = false;
-            // 
-            // TxtTelefone
-            // 
-            this.TxtTelefone.AnimateReadOnly = false;
-            this.TxtTelefone.AutoCompleteMode = System.Windows.Forms.AutoCompleteMode.None;
-            this.TxtTelefone.AutoCompleteSource = System.Windows.Forms.AutoCompleteSource.None;
-            this.TxtTelefone.BackgroundImageLayout = System.Windows.Forms.ImageLayout.None;
-            this.TxtTelefone.CharacterCasing = System.Windows.Forms.CharacterCasing.Normal;
-            this.TxtTelefone.Depth = 0;
-            this.TxtTelefone.Font = new System.Drawing.Font("Microsoft Sans Serif", 16F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Pixel);
-            this.TxtTelefone.HideSelection = true;
-            this.TxtTelefone.LeadingIcon = null;
-            this.TxtTelefone.Location = new System.Drawing.Point(809, 143);
-            this.TxtTelefone.Margin = new System.Windows.Forms.Padding(12);
-            this.TxtTelefone.MaxLength = 32767;
-            this.TxtTelefone.MouseState = ReaLTaiizor.Helper.MaterialDrawHelper.MaterialMouseState.OUT;
-            this.TxtTelefone.Name = "TxtTelefone";
-            this.TxtTelefone.PasswordChar = '\0';
-            this.TxtTelefone.PrefixSuffixText = null;
-            this.TxtTelefone.ReadOnly = false;
-            this.TxtTelefone.RightToLeft = System.Windows.Forms.RightToLeft.No;
-            this.TxtTelefone.SelectedText = "";
-            this.TxtTelefone.SelectionLength = 0;
-            this.TxtTelefone.SelectionStart = 0;
-            this.TxtTelefone.ShortcutsEnabled = true;
-            this.TxtTelefone.Size = new System.Drawing.Size(250, 48);
-            this.TxtTelefone.TabIndex = 11;
-            this.TxtTelefone.TabStop = false;
-            this.TxtTelefone.Text = "Telefone";
-            this.TxtTelefone.TextAlign = System.Windows.Forms.HorizontalAlignment.Left;
-            this.TxtTelefone.TrailingIcon = null;
-            this.TxtTelefone.UseSystemPasswordChar = false;
-            // 
-            // TxtNome
-            // 
-            this.TxtNome.AnimateReadOnly = false;
-            this.TxtNome.AutoCompleteMode = System.Windows.Forms.AutoCompleteMode.None;
-            this.TxtNome.AutoCompleteSource = System.Windows.Forms.AutoCompleteSource.None;
-            this.TxtNome.BackgroundImageLayout = System.Windows.Forms.ImageLayout.None;
-            this.TxtNome.CharacterCasing = System.Windows.Forms.CharacterCasing.Normal;
-            this.TxtNome.Depth = 0;
-            this.TxtNome.Font = new System.Drawing.Font("Microsoft Sans Serif", 16F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Pixel);
-            this.TxtNome.HideSelection = true;
-            this.TxtNome.LeadingIcon = null;
-            this.TxtNome.Location = new System.Drawing.Point(809, 71);
-            this.TxtNome.Margin = new System.Windows.Forms.Padding(12);
-            this.TxtNome.MaxLength = 32767;
-            this.TxtNome.MouseState = ReaLTaiizor.Helper.MaterialDrawHelper.MaterialMouseState.OUT;
-            this.TxtNome.Name = "TxtNome";
-            this.TxtNome.PasswordChar = '\0';
-            this.TxtNome.PrefixSuffixText = null;
-            this.TxtNome.ReadOnly = false;
-            this.TxtNome.RightToLeft = System.Windows.Forms.RightToLeft.No;
-            this.TxtNome.SelectedText = "";
-            this.TxtNome.SelectionLength = 0;
-            this.TxtNome.SelectionStart = 0;
-            this.TxtNome.ShortcutsEnabled = true;
-            this.TxtNome.Size = new System.Drawing.Size(250, 48);
-            this.TxtNome.TabIndex = 10;
-            this.TxtNome.TabStop = false;
-            this.TxtNome.Text = "Nome Completo";
-            this.TxtNome.TextAlign = System.Windows.Forms.HorizontalAlignment.Left;
-            this.TxtNome.TrailingIcon = null;
-            this.TxtNome.UseSystemPasswordChar = false;
+            this.TxtDefeito.AnimateReadOnly = false;
+            this.TxtDefeito.AutoCompleteMode = System.Windows.Forms.AutoCompleteMode.None;
+            this.TxtDefeito.AutoCompleteSource = System.Windows.Forms.AutoCompleteSource.None;
+            this.TxtDefeito.BackgroundImageLayout = System.Windows.Forms.ImageLayout.None;
+            this.TxtDefeito.CharacterCasing = System.Windows.Forms.CharacterCasing.Normal;
+            this.TxtDefeito.Depth = 0;
+            this.TxtDefeito.Font = new System.Drawing.Font("Microsoft Sans Serif", 16F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Pixel);
+            this.TxtDefeito.HideSelection = true;
+            this.TxtDefeito.LeadingIcon = null;
+            this.TxtDefeito.Location = new System.Drawing.Point(929, 71);
+            this.TxtDefeito.Margin = new System.Windows.Forms.Padding(12);
+            this.TxtDefeito.MaxLength = 32767;
+            this.TxtDefeito.MouseState = ReaLTaiizor.Helper.MaterialDrawHelper.MaterialMouseState.OUT;
+            this.TxtDefeito.Name = "TxtDefeito";
+            this.TxtDefeito.PasswordChar = '\0';
+            this.TxtDefeito.PrefixSuffixText = null;
+            this.TxtDefeito.ReadOnly = false;
+            this.TxtDefeito.RightToLeft = System.Windows.Forms.RightToLeft.No;
+            this.TxtDefeito.SelectedText = "";
+            this.TxtDefeito.SelectionLength = 0;
+            this.TxtDefeito.SelectionStart = 0;
+            this.TxtDefeito.ShortcutsEnabled = true;
+            this.TxtDefeito.Size = new System.Drawing.Size(250, 48);
+            this.TxtDefeito.TabIndex = 10;
+            this.TxtDefeito.TabStop = false;
+            this.TxtDefeito.Text = "Defeito Relatado";
+            this.TxtDefeito.TextAlign = System.Windows.Forms.HorizontalAlignment.Left;
+            this.TxtDefeito.TrailingIcon = null;
+            this.TxtDefeito.UseSystemPasswordChar = false;
             // 
             // ClienteComboBox
             // 
@@ -288,7 +175,7 @@
             this.ClienteComboBox.FormattingEnabled = true;
             this.ClienteComboBox.IntegralHeight = false;
             this.ClienteComboBox.ItemHeight = 43;
-            this.ClienteComboBox.Location = new System.Drawing.Point(1083, 70);
+            this.ClienteComboBox.Location = new System.Drawing.Point(784, 71);
             this.ClienteComboBox.Margin = new System.Windows.Forms.Padding(12);
             this.ClienteComboBox.MaxDropDownItems = 4;
             this.ClienteComboBox.MouseState = ReaLTaiizor.Helper.MaterialDrawHelper.MaterialMouseState.OUT;
@@ -296,18 +183,183 @@
             this.ClienteComboBox.Size = new System.Drawing.Size(121, 49);
             this.ClienteComboBox.StartIndex = 0;
             this.ClienteComboBox.TabIndex = 15;
+            this.ClienteComboBox.Tag = "Cliente";
+            // 
+            // PecaComboBox
+            // 
+            this.PecaComboBox.AutoResize = false;
+            this.PecaComboBox.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(255)))), ((int)(((byte)(255)))), ((int)(((byte)(255)))));
+            this.PecaComboBox.Depth = 0;
+            this.PecaComboBox.DrawMode = System.Windows.Forms.DrawMode.OwnerDrawVariable;
+            this.PecaComboBox.DropDownHeight = 174;
+            this.PecaComboBox.DropDownStyle = System.Windows.Forms.ComboBoxStyle.DropDownList;
+            this.PecaComboBox.DropDownWidth = 121;
+            this.PecaComboBox.Font = new System.Drawing.Font("Microsoft Sans Serif", 14F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Pixel);
+            this.PecaComboBox.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(222)))), ((int)(((byte)(0)))), ((int)(((byte)(0)))), ((int)(((byte)(0)))));
+            this.PecaComboBox.FormattingEnabled = true;
+            this.PecaComboBox.IntegralHeight = false;
+            this.PecaComboBox.ItemHeight = 43;
+            this.PecaComboBox.Location = new System.Drawing.Point(784, 144);
+            this.PecaComboBox.Margin = new System.Windows.Forms.Padding(12);
+            this.PecaComboBox.MaxDropDownItems = 4;
+            this.PecaComboBox.MouseState = ReaLTaiizor.Helper.MaterialDrawHelper.MaterialMouseState.OUT;
+            this.PecaComboBox.Name = "PecaComboBox";
+            this.PecaComboBox.Size = new System.Drawing.Size(121, 49);
+            this.PecaComboBox.StartIndex = 0;
+            this.PecaComboBox.TabIndex = 16;
+            this.PecaComboBox.Tag = "Peça";
+            // 
+            // StatusComboBox
+            // 
+            this.StatusComboBox.AutoResize = false;
+            this.StatusComboBox.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(255)))), ((int)(((byte)(255)))), ((int)(((byte)(255)))));
+            this.StatusComboBox.Depth = 0;
+            this.StatusComboBox.DrawMode = System.Windows.Forms.DrawMode.OwnerDrawVariable;
+            this.StatusComboBox.DropDownHeight = 174;
+            this.StatusComboBox.DropDownStyle = System.Windows.Forms.ComboBoxStyle.DropDownList;
+            this.StatusComboBox.DropDownWidth = 121;
+            this.StatusComboBox.Font = new System.Drawing.Font("Microsoft Sans Serif", 14F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Pixel);
+            this.StatusComboBox.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(222)))), ((int)(((byte)(0)))), ((int)(((byte)(0)))), ((int)(((byte)(0)))));
+            this.StatusComboBox.FormattingEnabled = true;
+            this.StatusComboBox.IntegralHeight = false;
+            this.StatusComboBox.ItemHeight = 43;
+            this.StatusComboBox.Items.AddRange(new object[] {
+            "Aberta ",
+            "Em análise",
+            "Aguardando peça ",
+            "Concluída"});
+            this.StatusComboBox.Location = new System.Drawing.Point(784, 217);
+            this.StatusComboBox.Margin = new System.Windows.Forms.Padding(12);
+            this.StatusComboBox.MaxDropDownItems = 4;
+            this.StatusComboBox.MouseState = ReaLTaiizor.Helper.MaterialDrawHelper.MaterialMouseState.OUT;
+            this.StatusComboBox.Name = "StatusComboBox";
+            this.StatusComboBox.Size = new System.Drawing.Size(121, 49);
+            this.StatusComboBox.StartIndex = 0;
+            this.StatusComboBox.TabIndex = 17;
+            this.StatusComboBox.Tag = "Status";
+            // 
+            // TxtValor
+            // 
+            this.TxtValor.AnimateReadOnly = false;
+            this.TxtValor.AutoCompleteMode = System.Windows.Forms.AutoCompleteMode.None;
+            this.TxtValor.AutoCompleteSource = System.Windows.Forms.AutoCompleteSource.None;
+            this.TxtValor.BackgroundImageLayout = System.Windows.Forms.ImageLayout.None;
+            this.TxtValor.CharacterCasing = System.Windows.Forms.CharacterCasing.Normal;
+            this.TxtValor.Depth = 0;
+            this.TxtValor.Font = new System.Drawing.Font("Microsoft Sans Serif", 16F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Pixel);
+            this.TxtValor.HideSelection = true;
+            this.TxtValor.LeadingIcon = null;
+            this.TxtValor.Location = new System.Drawing.Point(929, 143);
+            this.TxtValor.Margin = new System.Windows.Forms.Padding(12);
+            this.TxtValor.MaxLength = 32767;
+            this.TxtValor.MouseState = ReaLTaiizor.Helper.MaterialDrawHelper.MaterialMouseState.OUT;
+            this.TxtValor.Name = "TxtValor";
+            this.TxtValor.PasswordChar = '\0';
+            this.TxtValor.PrefixSuffixText = null;
+            this.TxtValor.ReadOnly = false;
+            this.TxtValor.RightToLeft = System.Windows.Forms.RightToLeft.No;
+            this.TxtValor.SelectedText = "";
+            this.TxtValor.SelectionLength = 0;
+            this.TxtValor.SelectionStart = 0;
+            this.TxtValor.ShortcutsEnabled = true;
+            this.TxtValor.Size = new System.Drawing.Size(250, 48);
+            this.TxtValor.TabIndex = 18;
+            this.TxtValor.TabStop = false;
+            this.TxtValor.Text = "Valor";
+            this.TxtValor.TextAlign = System.Windows.Forms.HorizontalAlignment.Left;
+            this.TxtValor.TrailingIcon = null;
+            this.TxtValor.UseSystemPasswordChar = false;
+            // 
+            // TxtDataEntrada
+            // 
+            this.TxtDataEntrada.AllowPromptAsInput = true;
+            this.TxtDataEntrada.AnimateReadOnly = false;
+            this.TxtDataEntrada.AsciiOnly = false;
+            this.TxtDataEntrada.BackgroundImageLayout = System.Windows.Forms.ImageLayout.None;
+            this.TxtDataEntrada.BeepOnError = false;
+            this.TxtDataEntrada.CutCopyMaskFormat = System.Windows.Forms.MaskFormat.IncludeLiterals;
+            this.TxtDataEntrada.Depth = 0;
+            this.TxtDataEntrada.Font = new System.Drawing.Font("Roboto", 16F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Pixel);
+            this.TxtDataEntrada.HidePromptOnLeave = false;
+            this.TxtDataEntrada.HideSelection = true;
+            this.TxtDataEntrada.InsertKeyMode = System.Windows.Forms.InsertKeyMode.Default;
+            this.TxtDataEntrada.LeadingIcon = null;
+            this.TxtDataEntrada.Location = new System.Drawing.Point(784, 290);
+            this.TxtDataEntrada.Margin = new System.Windows.Forms.Padding(12);
+            this.TxtDataEntrada.Mask = "99/99/9999";
+            this.TxtDataEntrada.MaxLength = 32767;
+            this.TxtDataEntrada.MouseState = ReaLTaiizor.Helper.MaterialDrawHelper.MaterialMouseState.OUT;
+            this.TxtDataEntrada.Name = "TxtDataEntrada";
+            this.TxtDataEntrada.PasswordChar = '\0';
+            this.TxtDataEntrada.PrefixSuffixText = null;
+            this.TxtDataEntrada.PromptChar = '_';
+            this.TxtDataEntrada.ReadOnly = false;
+            this.TxtDataEntrada.RejectInputOnFirstFailure = false;
+            this.TxtDataEntrada.ResetOnPrompt = true;
+            this.TxtDataEntrada.ResetOnSpace = true;
+            this.TxtDataEntrada.RightToLeft = System.Windows.Forms.RightToLeft.No;
+            this.TxtDataEntrada.SelectedText = "";
+            this.TxtDataEntrada.SelectionLength = 0;
+            this.TxtDataEntrada.SelectionStart = 0;
+            this.TxtDataEntrada.ShortcutsEnabled = true;
+            this.TxtDataEntrada.Size = new System.Drawing.Size(121, 48);
+            this.TxtDataEntrada.SkipLiterals = true;
+            this.TxtDataEntrada.TabIndex = 19;
+            this.TxtDataEntrada.TabStop = false;
+            this.TxtDataEntrada.Tag = "Data de Entrada";
+            this.TxtDataEntrada.Text = "  /  /";
+            this.TxtDataEntrada.TextAlign = System.Windows.Forms.HorizontalAlignment.Left;
+            this.TxtDataEntrada.TextMaskFormat = System.Windows.Forms.MaskFormat.IncludeLiterals;
+            this.TxtDataEntrada.TrailingIcon = null;
+            this.TxtDataEntrada.UseSystemPasswordChar = false;
+            this.TxtDataEntrada.ValidatingType = null;
+            // 
+            // ID
+            // 
+            this.ID.HeaderText = "ID";
+            this.ID.Name = "ID";
+            // 
+            // DataAbertura
+            // 
+            this.DataAbertura.HeaderText = "Data";
+            this.DataAbertura.Name = "DataAbertura";
+            // 
+            // ClienteNome
+            // 
+            this.ClienteNome.HeaderText = "Cliente";
+            this.ClienteNome.Name = "ClienteNome";
+            // 
+            // ProdutoNome
+            // 
+            this.ProdutoNome.HeaderText = "ProdutoNome";
+            this.ProdutoNome.Name = "ProdutoNome";
+            // 
+            // DefitoRelatado
+            // 
+            this.DefitoRelatado.HeaderText = "Defeito";
+            this.DefitoRelatado.Name = "DefitoRelatado";
+            // 
+            // ValorTotal
+            // 
+            this.ValorTotal.HeaderText = "Valor Total";
+            this.ValorTotal.Name = "ValorTotal";
+            // 
+            // Status
+            // 
+            this.Status.HeaderText = "Status";
+            this.Status.Name = "Status";
             // 
             // Forms_CadastroOrdemServico
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
-            this.ClientSize = new System.Drawing.Size(1287, 450);
+            this.ClientSize = new System.Drawing.Size(1190, 450);
+            this.Controls.Add(this.TxtDataEntrada);
+            this.Controls.Add(this.TxtValor);
+            this.Controls.Add(this.StatusComboBox);
+            this.Controls.Add(this.PecaComboBox);
             this.Controls.Add(this.ClienteComboBox);
-            this.Controls.Add(this.TxtBairro);
-            this.Controls.Add(this.TxtEndereco);
-            this.Controls.Add(this.TxtCPF);
-            this.Controls.Add(this.TxtTelefone);
-            this.Controls.Add(this.TxtNome);
+            this.Controls.Add(this.TxtDefeito);
             this.Controls.Add(this.ProdutosdataGridView);
             this.Controls.Add(this.btn_CancelarProduto);
             this.Controls.Add(this.btn_ExcluirProduto);
@@ -325,11 +377,18 @@
         private ReaLTaiizor.Controls.MaterialButton btn_ExcluirProduto;
         private ReaLTaiizor.Controls.MaterialButton btn_AdicionarProduto;
         private System.Windows.Forms.DataGridView ProdutosdataGridView;
-        private ReaLTaiizor.Controls.MaterialTextBoxEdit TxtBairro;
-        private ReaLTaiizor.Controls.MaterialTextBoxEdit TxtEndereco;
-        private ReaLTaiizor.Controls.MaterialTextBoxEdit TxtCPF;
-        private ReaLTaiizor.Controls.MaterialTextBoxEdit TxtTelefone;
-        private ReaLTaiizor.Controls.MaterialTextBoxEdit TxtNome;
+        private ReaLTaiizor.Controls.MaterialTextBoxEdit TxtDefeito;
         private ReaLTaiizor.Controls.MaterialComboBox ClienteComboBox;
+        private ReaLTaiizor.Controls.MaterialComboBox PecaComboBox;
+        private ReaLTaiizor.Controls.MaterialComboBox StatusComboBox;
+        private ReaLTaiizor.Controls.MaterialTextBoxEdit TxtValor;
+        private System.Windows.Forms.DataGridViewTextBoxColumn ID;
+        private System.Windows.Forms.DataGridViewTextBoxColumn DataAbertura;
+        private System.Windows.Forms.DataGridViewTextBoxColumn ClienteNome;
+        private System.Windows.Forms.DataGridViewTextBoxColumn ProdutoNome;
+        private System.Windows.Forms.DataGridViewTextBoxColumn DefitoRelatado;
+        private System.Windows.Forms.DataGridViewTextBoxColumn ValorTotal;
+        private System.Windows.Forms.DataGridViewTextBoxColumn Status;
+        private ReaLTaiizor.Controls.MaterialMaskedTextBox TxtDataEntrada;
     }
 }
