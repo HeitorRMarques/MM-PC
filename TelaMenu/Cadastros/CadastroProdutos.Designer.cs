@@ -1,6 +1,6 @@
 ﻿namespace TelaMenu.Cadastros
 {
-    partial class CadastroProdutos
+    partial class Forms_CadastroProdutos
     {
         /// <summary>
         /// Required designer variable.
@@ -31,6 +31,8 @@
             this.btn_AdicionarProduto = new ReaLTaiizor.Controls.MaterialButton();
             this.btn_ExcluirProduto = new ReaLTaiizor.Controls.MaterialButton();
             this.btn_CancelarProduto = new ReaLTaiizor.Controls.MaterialButton();
+            this.ProdutosdataGridView = new System.Windows.Forms.DataGridView();
+            ((System.ComponentModel.ISupportInitialize)(this.ProdutosdataGridView)).BeginInit();
             this.SuspendLayout();
             // 
             // btn_AdicionarProduto
@@ -97,16 +99,27 @@
             this.btn_CancelarProduto.UseAccentColor = false;
             this.btn_CancelarProduto.UseVisualStyleBackColor = true;
             // 
-            // CadastroProdutos
+            // ProdutosdataGridView
+            // 
+            this.ProdutosdataGridView.ColumnHeadersHeightSizeMode = System.Windows.Forms.DataGridViewColumnHeadersHeightSizeMode.AutoSize;
+            this.ProdutosdataGridView.Location = new System.Drawing.Point(15, 76);
+            this.ProdutosdataGridView.Margin = new System.Windows.Forms.Padding(12);
+            this.ProdutosdataGridView.Name = "ProdutosdataGridView";
+            this.ProdutosdataGridView.Size = new System.Drawing.Size(770, 300);
+            this.ProdutosdataGridView.TabIndex = 3;
+            // 
+            // Forms_CadastroProdutos
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
-            this.ClientSize = new System.Drawing.Size(800, 450);
+            this.ClientSize = new System.Drawing.Size(1400, 450);
+            this.Controls.Add(this.ProdutosdataGridView);
             this.Controls.Add(this.btn_CancelarProduto);
             this.Controls.Add(this.btn_ExcluirProduto);
             this.Controls.Add(this.btn_AdicionarProduto);
-            this.Name = "CadastroProdutos";
-            this.Text = "CadastroProdutos";
+            this.Name = "Forms_CadastroProdutos";
+            this.Text = "Cadastro de Produtos";
+            ((System.ComponentModel.ISupportInitialize)(this.ProdutosdataGridView)).EndInit();
             this.ResumeLayout(false);
 
         }
@@ -116,5 +129,6 @@
         private ReaLTaiizor.Controls.MaterialButton btn_AdicionarProduto;
         private ReaLTaiizor.Controls.MaterialButton btn_ExcluirProduto;
         private ReaLTaiizor.Controls.MaterialButton btn_CancelarProduto;
+        private System.Windows.Forms.DataGridView ProdutosdataGridView;
     }
 }

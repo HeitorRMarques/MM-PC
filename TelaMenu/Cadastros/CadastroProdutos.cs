@@ -4,9 +4,9 @@ using System.Windows.Forms;
 
 namespace TelaMenu.Cadastros
 {
-    public partial class CadastroProdutos : MaterialForm
+    public partial class Forms_CadastroProdutos : MaterialForm
     {
-        public CadastroProdutos()
+        public Forms_CadastroProdutos()
         {
             InitializeComponent();
         }

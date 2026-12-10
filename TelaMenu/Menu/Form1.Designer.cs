@@ -29,9 +29,9 @@
         private void InitializeComponent()
         {
             this.btn_Cliente = new ReaLTaiizor.Controls.MaterialButton();
-            this.materialButton2 = new ReaLTaiizor.Controls.MaterialButton();
-            this.materialButton3 = new ReaLTaiizor.Controls.MaterialButton();
-            this.materialButton1 = new ReaLTaiizor.Controls.MaterialButton();
+            this.btn_Produto = new ReaLTaiizor.Controls.MaterialButton();
+            this.btn_OrdemServico = new ReaLTaiizor.Controls.MaterialButton();
+            this.btn_TipoPrduto = new ReaLTaiizor.Controls.MaterialButton();
             this.SuspendLayout();
             // 
             // btn_Cliente
@@ -57,73 +57,73 @@
             this.btn_Cliente.UseVisualStyleBackColor = true;
             this.btn_Cliente.Click += new System.EventHandler(this.btn_Cliente_Click);
             // 
-            // materialButton2
+            // btn_Produto
             // 
-            this.materialButton2.AutoSize = false;
-            this.materialButton2.AutoSizeMode = System.Windows.Forms.AutoSizeMode.GrowAndShrink;
-            this.materialButton2.BackgroundImageLayout = System.Windows.Forms.ImageLayout.None;
-            this.materialButton2.Density = ReaLTaiizor.Controls.MaterialButton.MaterialButtonDensity.Default;
-            this.materialButton2.Depth = 0;
-            this.materialButton2.HighEmphasis = true;
-            this.materialButton2.Icon = null;
-            this.materialButton2.IconType = ReaLTaiizor.Controls.MaterialButton.MaterialIconType.Rebase;
-            this.materialButton2.Location = new System.Drawing.Point(15, 204);
-            this.materialButton2.Margin = new System.Windows.Forms.Padding(12);
-            this.materialButton2.MouseState = ReaLTaiizor.Helper.MaterialDrawHelper.MaterialMouseState.HOVER;
-            this.materialButton2.Name = "materialButton2";
-            this.materialButton2.NoAccentTextColor = System.Drawing.Color.Empty;
-            this.materialButton2.Size = new System.Drawing.Size(150, 40);
-            this.materialButton2.TabIndex = 1;
-            this.materialButton2.Text = "Produto";
-            this.materialButton2.Type = ReaLTaiizor.Controls.MaterialButton.MaterialButtonType.Contained;
-            this.materialButton2.UseAccentColor = false;
-            this.materialButton2.UseVisualStyleBackColor = true;
-            this.materialButton2.Click += new System.EventHandler(this.materialButton2_Click);
+            this.btn_Produto.AutoSize = false;
+            this.btn_Produto.AutoSizeMode = System.Windows.Forms.AutoSizeMode.GrowAndShrink;
+            this.btn_Produto.BackgroundImageLayout = System.Windows.Forms.ImageLayout.None;
+            this.btn_Produto.Density = ReaLTaiizor.Controls.MaterialButton.MaterialButtonDensity.Default;
+            this.btn_Produto.Depth = 0;
+            this.btn_Produto.HighEmphasis = true;
+            this.btn_Produto.Icon = null;
+            this.btn_Produto.IconType = ReaLTaiizor.Controls.MaterialButton.MaterialIconType.Rebase;
+            this.btn_Produto.Location = new System.Drawing.Point(15, 204);
+            this.btn_Produto.Margin = new System.Windows.Forms.Padding(12);
+            this.btn_Produto.MouseState = ReaLTaiizor.Helper.MaterialDrawHelper.MaterialMouseState.HOVER;
+            this.btn_Produto.Name = "btn_Produto";
+            this.btn_Produto.NoAccentTextColor = System.Drawing.Color.Empty;
+            this.btn_Produto.Size = new System.Drawing.Size(150, 40);
+            this.btn_Produto.TabIndex = 1;
+            this.btn_Produto.Text = "Produto";
+            this.btn_Produto.Type = ReaLTaiizor.Controls.MaterialButton.MaterialButtonType.Contained;
+            this.btn_Produto.UseAccentColor = false;
+            this.btn_Produto.UseVisualStyleBackColor = true;
+            
             // 
-            // materialButton3
+            // btn_OrdemServico
             // 
-            this.materialButton3.AutoSize = false;
-            this.materialButton3.AutoSizeMode = System.Windows.Forms.AutoSizeMode.GrowAndShrink;
-            this.materialButton3.BackgroundImageLayout = System.Windows.Forms.ImageLayout.None;
-            this.materialButton3.Density = ReaLTaiizor.Controls.MaterialButton.MaterialButtonDensity.Default;
-            this.materialButton3.Depth = 0;
-            this.materialButton3.HighEmphasis = true;
-            this.materialButton3.Icon = null;
-            this.materialButton3.IconType = ReaLTaiizor.Controls.MaterialButton.MaterialIconType.Rebase;
-            this.materialButton3.Location = new System.Drawing.Point(15, 140);
-            this.materialButton3.Margin = new System.Windows.Forms.Padding(12);
-            this.materialButton3.MouseState = ReaLTaiizor.Helper.MaterialDrawHelper.MaterialMouseState.HOVER;
-            this.materialButton3.Name = "materialButton3";
-            this.materialButton3.NoAccentTextColor = System.Drawing.Color.Empty;
-            this.materialButton3.Size = new System.Drawing.Size(150, 40);
-            this.materialButton3.TabIndex = 2;
-            this.materialButton3.Text = "Ordem de Serviço";
-            this.materialButton3.Type = ReaLTaiizor.Controls.MaterialButton.MaterialButtonType.Contained;
-            this.materialButton3.UseAccentColor = false;
-            this.materialButton3.UseVisualStyleBackColor = true;
-            this.materialButton3.Click += new System.EventHandler(this.materialButton3_Click);
+            this.btn_OrdemServico.AutoSize = false;
+            this.btn_OrdemServico.AutoSizeMode = System.Windows.Forms.AutoSizeMode.GrowAndShrink;
+            this.btn_OrdemServico.BackgroundImageLayout = System.Windows.Forms.ImageLayout.None;
+            this.btn_OrdemServico.Density = ReaLTaiizor.Controls.MaterialButton.MaterialButtonDensity.Default;
+            this.btn_OrdemServico.Depth = 0;
+            this.btn_OrdemServico.HighEmphasis = true;
+            this.btn_OrdemServico.Icon = null;
+            this.btn_OrdemServico.IconType = ReaLTaiizor.Controls.MaterialButton.MaterialIconType.Rebase;
+            this.btn_OrdemServico.Location = new System.Drawing.Point(15, 140);
+            this.btn_OrdemServico.Margin = new System.Windows.Forms.Padding(12);
+            this.btn_OrdemServico.MouseState = ReaLTaiizor.Helper.MaterialDrawHelper.MaterialMouseState.HOVER;
+            this.btn_OrdemServico.Name = "btn_OrdemServico";
+            this.btn_OrdemServico.NoAccentTextColor = System.Drawing.Color.Empty;
+            this.btn_OrdemServico.Size = new System.Drawing.Size(150, 40);
+            this.btn_OrdemServico.TabIndex = 2;
+            this.btn_OrdemServico.Text = "Ordem de Serviço";
+            this.btn_OrdemServico.Type = ReaLTaiizor.Controls.MaterialButton.MaterialButtonType.Contained;
+            this.btn_OrdemServico.UseAccentColor = false;
+            this.btn_OrdemServico.UseVisualStyleBackColor = true;
+            
             // 
-            // materialButton1
+            // btn_TipoPrduto
             // 
-            this.materialButton1.AutoSize = false;
-            this.materialButton1.AutoSizeMode = System.Windows.Forms.AutoSizeMode.GrowAndShrink;
-            this.materialButton1.BackgroundImageLayout = System.Windows.Forms.ImageLayout.None;
-            this.materialButton1.Density = ReaLTaiizor.Controls.MaterialButton.MaterialButtonDensity.Default;
-            this.materialButton1.Depth = 0;
-            this.materialButton1.HighEmphasis = true;
-            this.materialButton1.Icon = null;
-            this.materialButton1.IconType = ReaLTaiizor.Controls.MaterialButton.MaterialIconType.Rebase;
-            this.materialButton1.Location = new System.Drawing.Point(15, 268);
-            this.materialButton1.Margin = new System.Windows.Forms.Padding(12);
-            this.materialButton1.MouseState = ReaLTaiizor.Helper.MaterialDrawHelper.MaterialMouseState.HOVER;
-            this.materialButton1.Name = "materialButton1";
-            this.materialButton1.NoAccentTextColor = System.Drawing.Color.Empty;
-            this.materialButton1.Size = new System.Drawing.Size(150, 40);
-            this.materialButton1.TabIndex = 3;
-            this.materialButton1.Text = "Tipo de Produto";
-            this.materialButton1.Type = ReaLTaiizor.Controls.MaterialButton.MaterialButtonType.Contained;
-            this.materialButton1.UseAccentColor = false;
-            this.materialButton1.UseVisualStyleBackColor = true;
+            this.btn_TipoPrduto.AutoSize = false;
+            this.btn_TipoPrduto.AutoSizeMode = System.Windows.Forms.AutoSizeMode.GrowAndShrink;
+            this.btn_TipoPrduto.BackgroundImageLayout = System.Windows.Forms.ImageLayout.None;
+            this.btn_TipoPrduto.Density = ReaLTaiizor.Controls.MaterialButton.MaterialButtonDensity.Default;
+            this.btn_TipoPrduto.Depth = 0;
+            this.btn_TipoPrduto.HighEmphasis = true;
+            this.btn_TipoPrduto.Icon = null;
+            this.btn_TipoPrduto.IconType = ReaLTaiizor.Controls.MaterialButton.MaterialIconType.Rebase;
+            this.btn_TipoPrduto.Location = new System.Drawing.Point(15, 268);
+            this.btn_TipoPrduto.Margin = new System.Windows.Forms.Padding(12);
+            this.btn_TipoPrduto.MouseState = ReaLTaiizor.Helper.MaterialDrawHelper.MaterialMouseState.HOVER;
+            this.btn_TipoPrduto.Name = "btn_TipoPrduto";
+            this.btn_TipoPrduto.NoAccentTextColor = System.Drawing.Color.Empty;
+            this.btn_TipoPrduto.Size = new System.Drawing.Size(150, 40);
+            this.btn_TipoPrduto.TabIndex = 3;
+            this.btn_TipoPrduto.Text = "Tipo de Produto";
+            this.btn_TipoPrduto.Type = ReaLTaiizor.Controls.MaterialButton.MaterialButtonType.Contained;
+            this.btn_TipoPrduto.UseAccentColor = false;
+            this.btn_TipoPrduto.UseVisualStyleBackColor = true;
             // 
             // Forms_Menu
             // 
@@ -132,9 +132,9 @@
             this.BackgroundImage = global::TelaMenu.Properties.Resources.images__1_;
             this.BackgroundImageLayout = System.Windows.Forms.ImageLayout.Center;
             this.ClientSize = new System.Drawing.Size(800, 400);
-            this.Controls.Add(this.materialButton1);
-            this.Controls.Add(this.materialButton3);
-            this.Controls.Add(this.materialButton2);
+            this.Controls.Add(this.btn_TipoPrduto);
+            this.Controls.Add(this.btn_OrdemServico);
+            this.Controls.Add(this.btn_Produto);
             this.Controls.Add(this.btn_Cliente);
             this.Name = "Forms_Menu";
             this.Sizable = false;
@@ -146,9 +146,9 @@
         #endregion
 
         private ReaLTaiizor.Controls.MaterialButton btn_Cliente;
-        private ReaLTaiizor.Controls.MaterialButton materialButton2;
-        private ReaLTaiizor.Controls.MaterialButton materialButton3;
-        private ReaLTaiizor.Controls.MaterialButton materialButton1;
+        private ReaLTaiizor.Controls.MaterialButton btn_Produto;
+        private ReaLTaiizor.Controls.MaterialButton btn_OrdemServico;
+        private ReaLTaiizor.Controls.MaterialButton btn_TipoPrduto;
     }
 }
 

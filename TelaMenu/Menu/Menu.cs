@@ -1,8 +1,12 @@
-﻿using ReaLTaiizor.Forms;
+﻿using App.Cadastros;
+using App.Infra;
+using AssistenciaApp.Infra;
+using Microsoft.Extensions.DependencyInjection;
 using ReaLTaiizor.Controls;
+using ReaLTaiizor.Forms;
+using System;
 using System.Windows.Forms;
 using TelaMenu.Cadastros;
-using System;
 
 namespace App
 {
@@ -13,33 +17,39 @@ namespace App
             InitializeComponent();
         }
 
-        private void btn_Cliente_Click(object sender, System.EventArgs e)
+        private void AbrirTela<TForm>() where TForm : Form
         {
-            ExibeFormulario<Forms_CadastroClientes>();
-        }
-
-        private void materialButton3_Click(object sender, System.EventArgs e)
-        {
-            ExibeFormulario<Forms_CadastroClientes>();
-        }
-
-        private void materialButton2_Click(object sender, System.EventArgs e)
-        {
-            ExibeFormulario<Forms_CadastroClientes>();
-        }
-
-        private void ExibeFormulario<TFormulario>() where TFormulario : Form
-        {
-            var cad = ConfigureDI.ServiceProvider!.GetService<TFormulario>();
-            if (cad != null && !cad.IsDisposed)
+            var provider = ConfigureDI.ServiceProvider;
+            if (provider == null)
             {
-                cad.MdiParent = this;
-                cad.Show();
+                MessageBox.Show("Serviços não inicializados.", "Erro", MessageBoxButtons.OK, MessageBoxIcon.Error);
+                return;
             }
-            else
-            {
-                MessageBox.Show($"Não foi possível abrir o formulário {typeof(TFormulario).Name}.", "Erro", MessageBoxButtons.OK, MessageBoxIcon.Error);
-            }
+
+            using var scope = provider.CreateScope();
+            var form = scope.ServiceProvider.GetRequiredService<TForm>();
+            form.StartPosition = FormStartPosition.CenterParent;
+            form.ShowDialog(this);
+        }
+
+        private void btn_Cliente_Click(object? sender, EventArgs e)
+        {
+            AbrirTela<Forms_CadastroClientes>();
+        }
+
+        private void btn_OrdemServico_Click(object? sender, EventArgs e)
+        {
+            AbrirTela<Forms_CadastroOrdemServico>();
+        }
+
+        private void btn_Produto_Click(object? sender, EventArgs e)
+        {
+            AbrirTela<Forms_CadastroProdutos>();
+        }
+
+        private void btn_TipoProduto_Click(object? sender, EventArgs e)
+        {
+            AbrirTela<Forms_CadastroTipoProduto>();
         }
     }
 }

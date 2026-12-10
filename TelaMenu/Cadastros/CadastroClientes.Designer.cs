@@ -31,6 +31,10 @@
             this.btn_Excluir = new ReaLTaiizor.Controls.MaterialButton();
             this.btn_Cancelar = new ReaLTaiizor.Controls.MaterialButton();
             this.btn_AdicionarCliente = new ReaLTaiizor.Controls.MaterialButton();
+            this.ClientedataGridView = new System.Windows.Forms.DataGridView();
+            this.dataGridView2 = new System.Windows.Forms.DataGridView();
+            ((System.ComponentModel.ISupportInitialize)(this.ClientedataGridView)).BeginInit();
+            ((System.ComponentModel.ISupportInitialize)(this.dataGridView2)).BeginInit();
             this.SuspendLayout();
             // 
             // btn_Excluir
@@ -102,17 +106,38 @@
             this.btn_AdicionarCliente.UseVisualStyleBackColor = true;
             this.btn_AdicionarCliente.Click += new System.EventHandler(this.btn_Adicionar_Click);
             // 
+            // ClientedataGridView
+            // 
+            this.ClientedataGridView.ColumnHeadersHeightSizeMode = System.Windows.Forms.DataGridViewColumnHeadersHeightSizeMode.AutoSize;
+            this.ClientedataGridView.Location = new System.Drawing.Point(15, 76);
+            this.ClientedataGridView.Margin = new System.Windows.Forms.Padding(12);
+            this.ClientedataGridView.Name = "ClientedataGridView";
+            this.ClientedataGridView.Size = new System.Drawing.Size(770, 300);
+            this.ClientedataGridView.TabIndex = 3;
+            // 
+            // dataGridView2
+            // 
+            this.dataGridView2.ColumnHeadersHeightSizeMode = System.Windows.Forms.DataGridViewColumnHeadersHeightSizeMode.AutoSize;
+            this.dataGridView2.Location = new System.Drawing.Point(370, 406);
+            this.dataGridView2.Name = "dataGridView2";
+            this.dataGridView2.Size = new System.Drawing.Size(8, 8);
+            this.dataGridView2.TabIndex = 4;
+            // 
             // Forms_CadastroClientes
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
             this.ClientSize = new System.Drawing.Size(800, 450);
+            this.Controls.Add(this.dataGridView2);
+            this.Controls.Add(this.ClientedataGridView);
             this.Controls.Add(this.btn_Cancelar);
             this.Controls.Add(this.btn_Excluir);
             this.Controls.Add(this.btn_AdicionarCliente);
             this.Name = "Forms_CadastroClientes";
-            this.Text = "Cadastro Clientes";
+            this.Text = "Cadastro de Clientes";
             this.Load += new System.EventHandler(this.CadastroClientes_Load);
+            ((System.ComponentModel.ISupportInitialize)(this.ClientedataGridView)).EndInit();
+            ((System.ComponentModel.ISupportInitialize)(this.dataGridView2)).EndInit();
             this.ResumeLayout(false);
 
         }
@@ -121,5 +146,7 @@
         private ReaLTaiizor.Controls.MaterialButton btn_Excluir;
         private ReaLTaiizor.Controls.MaterialButton btn_Cancelar;
         private ReaLTaiizor.Controls.MaterialButton btn_AdicionarCliente;
+        private System.Windows.Forms.DataGridView ClientedataGridView;
+        private System.Windows.Forms.DataGridView dataGridView2;
     }
 }
