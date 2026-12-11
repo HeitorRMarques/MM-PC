@@ -1,5 +1,5 @@
 ﻿using AssistenciaRepository.Base;
-
+using FluentValidation;
 using MM_PCs.Base;
 using System.ComponentModel.DataAnnotations;
 
