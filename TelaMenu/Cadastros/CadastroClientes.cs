@@ -11,7 +11,7 @@ using AssistenciaService.Validators;
 
 namespace TelaMenu.Cadastros
 {
-    public partial class CadastroClientes : Form
+    public partial class CadastroClientes : MaterialForm
     {
         private readonly IBaseService<Cliente> _clienteService;
         private readonly BindingList<Cliente> _clientes = new();
@@ -32,7 +32,7 @@ namespace TelaMenu.Cadastros
             dgvClientes.ReadOnly = true;
             dgvClientes.SelectionMode = DataGridViewSelectionMode.FullRowSelect;
 
-            // Mapeia as colunas existentes na grelha (Nome, Telefone, CPF, Endereço, Column1 -> Bairro)
+            
             if (dgvClientes.Columns.Count >= 5)
             {
                 dgvClientes.Columns[0].DataPropertyName = nameof(Cliente.Nome);
